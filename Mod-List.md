@@ -1,2 +1,3 @@
 - [TestMod](https://github.com/l-Luna/OMTestMod): Shows mod structure, adds a multi-bonder shaped triplex bonder, and adds Aether and Uranium.
 - [Zoom Tool](https://github.com/l-Luna/ZoomTool): Allows zooming in and out of the solution editor using ctrl-comma and ctrl-dot.
+- [Scaffolding Mod](https://github.com/icwass/OMScaffoldingMod): Adds glyphs of scaffolding that create a single instance of an atom on startup.
