@@ -1,3 +1,4 @@
+## Mod Structure
 A Quintessential mod is a folder or zip file, containing any number of textures and assets, possibly compiled code, and a `quintessential.yaml` file.
 
 The `quintessential.yaml` file must be in the mod's root (i.e. directly inside the folder or zip file), and contains the mod's name and version, and optionally a list of dependencies, optional dependencies, and path to a DLL file. A simple example could be:
@@ -8,6 +9,7 @@ Version: 1.0.0
 ```
 
 The mod's name can be anything you like, but it's recommended to stick to alphanumeric characters. Spaces are stripped at runtime, and including those here may confuse you later on.
+
 The mod's version should follow semantic versioning: `major.minor.patch`, where the patch number changes on bugfix releases, and the major version changes on releases that break existing saves, or break mods that depend on this.
 
 A more complex file could look like this:
@@ -25,7 +27,55 @@ OptionalDependencies:
 ```
 
 All dependencies must be present, at or above the specified version, for the mod to be loaded. The mod will always be loaded after dependencies.
+
 If an optional dependency is present below the specified version, the mod won't be loaded. The mod will always be loaded after any present optional dependencies.
+
 `DLL` is a relative path from the mod's root to a DLL file containing compiled code for the mod. Code modding is detailed later.
 
+## Adding and replacing textures
 To include textures, create a `Content` folder in your mod's root. Any textures there will override vanilla's ones (if they have the same name and path). Other assets, like audio or text, can't be overridden yet.
+
+## Code modding
+To include code in your mod, create a "class library" project in Visual Studio (or equivalent for your IDE), targetting .NET Framework 4.5.1. Add the following assemblies from your Opus Magnum folder as assembly references:
+- `ModdedLightning.exe`
+- `MMHOOK_ModdedLightning.exe`
+- `Mono.Cecil.dll`
+- `MonoMod.Utils.dll`
+- `MonoMod.RuntimeDetour.dll`
+Note: `MMHOOK_ModdedLightning.exe` may not be present if Opus Mutatum failed to run MonoMod. Run `OpusMutatum merge` to generate it.
+
+Create a class that inherits from `QuintessentialMod`, and implement the abstract methods. You can use `On` and `IL` hooks to add to or modify vanilla code. See [the RuntimeDetour README](https://github.com/MonoMod/MonoMod/blob/master/README-RuntimeDetour.md) for more info.
+
+Quintessential provides some utilities for adding parts, accessible in `QApi`. Adding atoms is also possible - see TestMod for an example. More utilities will be added to Quintessential in the future.
+
+### Mod Settings
+
+You can add settings to your mod, which can be accessed in the Mods menu and persist between loads. Create a class for storing your settings, with a public field per setting. Set the `Settings` field to an instance of your settings type, and override `SettingsType` to return the settings type.
+
+Boolean fields appear as checkboxes, and `SettingsButton` fields appear as clickable buttons. To set the label for the field manually, assign the `SettingsLabel` attribute to the field. (Button fields, and anything else you don't want serialized, must be assigned `YamlIgnore`.)
+
+Settings are loaded just before `PostLoad`, and `ApplySettings` is called whenever (non-button) settings are loaded or modified.
+
+Example:
+```csharp
+public class ModClass : QuintessentialMod {
+    
+    public override void Load() {
+        Settings = new TestSettings();
+    }
+    
+    // ...
+    
+    public override Type SettingsType => typeof(MySettings);
+    
+    public class MySettings {
+
+        [SettingsLabel("Look Henly, I'm a checkbox!")]
+        public bool MyCheckbox = false;
+
+        [YamlIgnore]
+        [SettingsLabel("Click me!")]
+        public SettingsButton Button = () => Logger.Log("I've been clicked!");
+    }
+}
+```
