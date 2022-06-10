@@ -61,7 +61,6 @@
 
 5. In a directory that preferably isn't Opus Magnum, run  
     `git clone https://github.com/QuintessentialOM/OpusMutatum/` 
-
 and 
     `git clone https://github.com/ColdCalzone/Quintessential -branch linux`
 
