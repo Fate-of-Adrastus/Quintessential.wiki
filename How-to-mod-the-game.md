@@ -1,3 +1,4 @@
+# Windows
 1. Change to the previous build
     1. If you’re using Steam, right-click on Opus Magnum
     2. Select `Properties`
