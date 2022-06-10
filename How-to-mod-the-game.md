@@ -31,7 +31,7 @@
 >     1 mods loaded
 ![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/Z54at61.png)
 
-9. Now that you have a modded game, [add some mods from github](https://github.com/QuintessentialOM/Quintessential/wiki/Mod-List). 
+9. Now that you have a modded game, [add some mods](https://github.com/QuintessentialOM/Quintessential/wiki/Mod-List). 
     1. Download a zip file from the link. 
     2. Place it into Opus Magnum\Mods folder that has been generated
     3. Run the modded instance
