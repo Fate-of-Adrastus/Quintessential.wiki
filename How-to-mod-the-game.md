@@ -60,11 +60,9 @@
 ![](https://imgur.com/AR8k70o.png)
 
 5. In a directory that preferably isn't Opus Magnum, run  
-
     `git clone https://github.com/QuintessentialOM/OpusMutatum/` 
 
 and 
-
     `git clone https://github.com/ColdCalzone/Quintessential -branch linux`
 
 6. `cd OpusMutatum` and `run dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
