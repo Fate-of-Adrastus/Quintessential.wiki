@@ -5,6 +5,7 @@
     3. Select `Betas`, select `previous - Public default branch` from the dropdown menu
 
 ![](https://imgur.com/AEw9urd.png)
+
 ![](https://imgur.com/arYUrG6.png)
 
 2. Download [QuintessentialFirstSetupV1.zip](https://drive.google.com/file/d/1oT8y-gVtzEMDGDo5vktolJewCWsOgxjj/view?usp=drivesdk)
@@ -37,3 +38,53 @@
 10. The custom puzzles and solutions will be saved in: 
     * Puzzles: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\NonSteamUser\custom\`
     * Solutions: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\NonSteamUser\`
+
+# Linux
+
+1. Follow this guide to get dotnet on linux : [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
+
+2. Change to the previous build
+    1. If you’re using Steam, right-click on Opus Magnum
+    2. Select `Properties`
+    3. Select `Betas`, select `previous - Public default branch` from the dropdown menu
+
+![](https://imgur.com/AEw9urd.png)
+
+![](https://imgur.com/arYUrG6.png)
+
+3. Download [QuintessentialFirstSetupV1.zip](https://drive.google.com/file/d/1oT8y-gVtzEMDGDo5vktolJewCWsOgxjj/view?usp=drivesdk)
+
+4. Unzip and copy all contents to Opus Magnum folder 
+    1. If you’re using Steam, right-click on Opus Magnum, then select `Manage > Browse Local Files` to open local Opus Magnum folder
+
+![](https://imgur.com/AR8k70o.png)
+
+5. In a directory that preferably isn't Opus Magnum, run  
+
+    `git clone https://github.com/QuintessentialOM/OpusMutatum/` 
+
+and 
+
+    `git clone https://github.com/ColdCalzone/Quintessential -branch linux`
+
+6. `cd OpusMutatum` and `run dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
+
+7. Open Quintessential in a file browser and open `Quintessential.csproj`. 
+
+8. Copy all the files found in `<HintPath>` to the Quintessential directory and change the paths to look like the image: 
+
+![](https://imgur.com/eHjP3wm.png)
+
+9. Open the Quintessential directory in a terminal and run dotnet build. Copy the outputs from `bin/Debug/net451` into your Opus Magnum folder.
+
+10. Run `mono OpusMutatum.exe`.
+
+11. If that went well, you should see several new files. The files named `ModdedLightning.bin.x86` and `ModdedLightning.bin.x86_64` are the files you will run, depending on your computer's architecture.
+
+12. The lower left corner of the start screen should say 
+    Quintessential v0.3.0
+    1 mods loaded
+
+![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/Z54at61.png)
+
+13. Solutions are in the directory `~/.local/share/Opus Magnum/NonSteamUser`, custom puzzles in the `custom` subdirectory.
