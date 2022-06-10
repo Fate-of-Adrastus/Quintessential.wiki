@@ -33,7 +33,7 @@
 
 9. Now that you have a modded game, [add some mods](https://github.com/QuintessentialOM/Quintessential/wiki/Mod-List). 
     1. Download a zip file from the link. 
-    2. Place it into Opus Magnum\Mods folder that has been generated
+    2. Place it into `Opus Magnum\Mods` folder that has been generated
     3. Run the modded instance
 10. The custom puzzles and solutions will be saved in: 
     * Puzzles: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\NonSteamUser\custom\`
