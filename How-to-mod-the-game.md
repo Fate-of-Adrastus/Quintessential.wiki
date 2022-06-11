@@ -72,7 +72,7 @@ and
 
 ![](https://imgur.com/eHjP3wm.png)
 
-9. Open the Quintessential directory in a terminal and run dotnet build. Copy the outputs from `bin/Debug/net451` into your Opus Magnum folder.
+9. Open the Quintessential directory in a terminal and run dotnet build. Copy the outputs from `bin/Debug/net452` into your Opus Magnum folder.
 
 10. Run `mono OpusMutatum.exe`.
 
