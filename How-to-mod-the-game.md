@@ -79,8 +79,8 @@ and
 11. If that went well, you should see several new files. The files named `ModdedLightning.bin.x86` and `ModdedLightning.bin.x86_64` are the files you will run, depending on your computer's architecture.
 
 12. The lower left corner of the start screen should say 
-    Quintessential v0.3.0
-    1 mods loaded
+>     Quintessential v0.3.0
+>     1 mods loaded
 
 ![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/Z54at61.png)
 
