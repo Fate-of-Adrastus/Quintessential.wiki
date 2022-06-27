@@ -68,9 +68,31 @@ and
 
 7. Open Quintessential in a file browser and open `Quintessential.csproj`. 
 
-8. Copy all the files found in `<HintPath>` to the Quintessential directory and change the paths to look like the image: 
+8. Copy all the files found in `<HintPath>` to the Quintessential directory and change the paths to look like this: 
 
-![](https://imgur.com/eHjP3wm.png)
+>     <ItemGroup>
+>         <Reference Include="Lightning">
+>             <HintPath>IntermediaryLightning.exe</HintPath>
+>             <Private>false</Private>
+>             <CopyLocal>False</CopyLocal>
+>         </Reference>
+>         <Reference Include="Mono.Cecil">
+>             <HintPath>Mono.Cecil.dll</HintPath>
+>             <CopyLocal>False</CopyLocal>
+>         </Reference>
+>         <Reference Include="MonoMod">
+>             <HintPath>MonoMod.exe</HintPath>
+>             <CopyLocal>False</CopyLocal>
+>         </Reference>
+>         <Reference Include="MonoMod.Common">
+>             <HintPath>MonoMod.Common.dll</HintPath>
+>             <CopyLocal>False</CopyLocal>
+>         </Reference>
+>         <Reference Include="MonoMod.Utils">
+>             <HintPath>MonoMod.Utils.dll</HintPath>
+>             <CopyLocal>False</CopyLocal>
+>         </Reference>
+>     </ItemGroup>
 
 9. Open the Quintessential directory in a terminal and run dotnet build. Copy the outputs from `bin/Debug/net452` into your Opus Magnum folder.
 
