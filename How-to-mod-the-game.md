@@ -39,7 +39,7 @@
     * Puzzles: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\NonSteamUser\custom\`
     * Solutions: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\NonSteamUser\`
 
-# macOS / Linux
+# Linux
 
 1. Follow this guide to get dotnet on linux : [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
 
