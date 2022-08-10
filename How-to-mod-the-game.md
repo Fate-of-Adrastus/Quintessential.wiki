@@ -41,7 +41,7 @@
 
 # Linux
 
-1. Follow this guide to get dotnet on linux : [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
+1. Your dependencies are `mono` and `dotnet`. You can follow this guide to get `dotnet` on Linux : [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux). Note that you require both the sdk to build.
 
 2. Change to the previous build
     1. If you’re using Steam, right-click on Opus Magnum
@@ -62,41 +62,49 @@
 5. In a directory that preferably isn't Opus Magnum, run  
     `git clone https://github.com/QuintessentialOM/OpusMutatum/` 
 and 
-    `git clone https://github.com/ColdCalzone/Quintessential -branch linux`
+    `git clone https://github.com/QuintessentialOM/Quintessential`. 
 
-6. `cd OpusMutatum` and `run dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
+6. `cd OpusMutatum` and run `dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
 
-7. Open Quintessential in a file browser and open `Quintessential.csproj`. 
+7. Run `mono OpusMutatum.exe intermediary` in the Opus Magnum folder.
 
-8. Copy all the files found in `<HintPath>` to the Quintessential directory and change the paths to look like this: 
+8. Return to the directory in Step 5 and `cd Quintessential`. Then, open  `Quintessential.csproj` in a text editor. 
 
->     <ItemGroup>
->         <Reference Include="Lightning">
->             <HintPath>IntermediaryLightning.exe</HintPath>
->             <Private>false</Private>
->             <CopyLocal>False</CopyLocal>
->         </Reference>
->         <Reference Include="Mono.Cecil">
->             <HintPath>Mono.Cecil.dll</HintPath>
->             <CopyLocal>False</CopyLocal>
->         </Reference>
->         <Reference Include="MonoMod">
->             <HintPath>MonoMod.exe</HintPath>
->             <CopyLocal>False</CopyLocal>
->         </Reference>
->         <Reference Include="MonoMod.Common">
->             <HintPath>MonoMod.Common.dll</HintPath>
->             <CopyLocal>False</CopyLocal>
->         </Reference>
->         <Reference Include="MonoMod.Utils">
->             <HintPath>MonoMod.Utils.dll</HintPath>
->             <CopyLocal>False</CopyLocal>
->         </Reference>
->     </ItemGroup>
+8. Identify the lines that look like the following,
 
-9. Open the Quintessential directory in a terminal and run dotnet build. Copy the outputs from `bin/Debug/net452` into your Opus Magnum folder.
+>      <ItemGroup>
+>        <Reference Include="Ionic.Zip.Reduced">
+>          <HintPath>Ionic.Zip.Reduced.dll</HintPath>
+>          <CopyLocal>False</CopyLocal>
+>        </Reference>
+>        <Reference Include="Lightning">
+>          <HintPath>IntermediaryLightning.exe</HintPath>
+>          <Private>false</Private>
+>          <CopyLocal>False</CopyLocal>
+>        </Reference>
+>        <Reference Include="Mono.Cecil">
+>          <HintPath>Mono.Cecil.dll</HintPath>
+>          <CopyLocal>False</CopyLocal>
+>        </Reference>
+>        <Reference Include="MonoMod">
+>          <HintPath>MonoMod.exe</HintPath>
+>          <CopyLocal>False</CopyLocal>
+>        </Reference>
+>        <Reference Include="MonoMod.Common">
+>          <HintPath>MonoMod.Common.dll</HintPath>
+>          <CopyLocal>False</CopyLocal>
+>        </Reference>
+>        <Reference Include="MonoMod.Utils">
+>          <HintPath>MonoMod.Utils.dll</HintPath>
+>          <CopyLocal>False</CopyLocal>
+>        </Reference>
+>      </ItemGroup>
 
-10. Run `mono OpusMutatum.exe`.
+Changing the paths in `<HintPath>` as above. Open your Opus Magnum folder and copy the six files `Ionic.Zip.Reduced.dll`, `IntermediaryLightning.exe`, `Mono.Cecil.dll`, `MonoMod.exe`, `MonoMod.Common.dll` and `MonoMod.Utils.dll` back into your Quintessential folder. 
+
+9. Open the Quintessential directory in a terminal and run `dotnet build`. Copy the outputs from `bin/Debug/net452` into your Opus Magnum folder.
+
+10. In your Opus Magnum folder, run `mono OpusMutatum.exe`.
 
 11. If that went well, you should see several new files. The files named `ModdedLightning.bin.x86` and `ModdedLightning.bin.x86_64` are the files you will run, depending on your computer's architecture.
 
