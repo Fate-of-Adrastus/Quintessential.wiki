@@ -6,6 +6,7 @@
 - [Embrace Infinifactory](https://github.com/icwass/EmbraceInfinifactory): Adds gameplay elements from "Infinifactory", like welders and conveyor belts.
 - [Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez): Adds gameplay elements from "Molek Syntez", i.e. the manipulators.
 - [OMG](https://github.com/ColdCalzone/Omg): A Command line utility to make GIFs from solution files.
-
+- [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
+- [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
 
 The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as reference, but is outdated and incompatible with Unstable Elements.
