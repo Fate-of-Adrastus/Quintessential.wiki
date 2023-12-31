@@ -3,11 +3,11 @@
 - [FrameratePatch](https://github.com/icwass/FrameratePatch): Improves game performance with code tweaks.
 - [FTSIGCTU](https://github.com/icwass/FTSIGCTU): Adds a number of QOL features, like mirroring parts, a track-editing tool, and more.
 - [OMG](https://github.com/ColdCalzone/Omg): A Command line utility to make GIFs from solution files.
+- [OMComments](https://github.com/icwass/OMComments): Adds the Comment glyph.
 
-### Mods that add puzzle content
+### Mods that add content
 - [Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs): Adds glyphs of scaffolding that create a single instance of an atom on startup.
 - [Unstable Elements](https://github.com/l-Luna/UnstableElements): Adds unstable Aether and Uranium atoms, and a glyph for producing Uranium.
-- [OMComments](https://github.com/icwass/OMComments): Adds the Comment glyph.
 - [Embrace Infinifactory](https://github.com/icwass/EmbraceInfinifactory): Adds gameplay elements from "Infinifactory", like welders and conveyor belts.
 - [Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez): Adds gameplay elements from "Molek Syntez", i.e. the manipulators.
 - [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
