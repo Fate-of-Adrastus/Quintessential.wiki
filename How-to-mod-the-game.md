@@ -29,7 +29,7 @@
     The lower left corner of the start screen should say:
 >     Quintessential v0.4.0
 >     1 mods loaded
-![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/iHeBqT4.png)
+![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/yLUsBT8.png)
 
 9. Now that you have a modded game, [add some mods](https://github.com/QuintessentialOM/Quintessential/wiki/Mod-List). 
     1. Download a zip file from the link. 
