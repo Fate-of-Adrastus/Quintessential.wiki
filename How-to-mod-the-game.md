@@ -32,7 +32,8 @@
 ![A modded instance of Opus Magnum with a few mods added in. ](https://i.imgur.com/yLUsBT8.png)
 
 9. Now that you have a modded game, [add some mods](https://github.com/QuintessentialOM/Quintessential/wiki/Mod-List). 
-    1. Download a zip file from the link. 
+    1. Download a zip file from the link. You should download the release, not the source code. 
+![You should download the release, not the source code.](https://github.com/QuintessentialOM/Quintessential/assets/13237198/3f6c7e64-f7d8-4395-8319-d7ca9d72717c)
     2. Place it into `Opus Magnum\Mods` folder that has been generated
     3. Run the modded instance
 10. The custom puzzles and solutions will be saved in: 
