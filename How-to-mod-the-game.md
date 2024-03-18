@@ -18,7 +18,7 @@
 
 4. Download the latest version (1.0) of [OpusMutatum.exe](https://github.com/QuintessentialOM/OpusMutatum/releases/tag/v1.0) from github
 
-5. Download the latest version (0.4.0) of [Quintessential.dll](https://github.com/QuintessentialOM/Quintessential/releases/tag/v0.4.0) from github
+5. Download the latest version (0.5.1) of [Quintessential.dll](https://github.com/QuintessentialOM/Quintessential/releases/tag/v0.5.1) from github
 
 6. Replace both `Quintessential.dll` and `OpusMutatum.dll` in your Opus Magnum folder with the downloaded files
 
@@ -27,7 +27,7 @@
 8. If everything went well, there should be a file named `ModdedLightning.exe`. That is the modded instance of the game. Run it. 
 
     The lower left corner of the start screen should say:
->     Quintessential v0.4.0
+>     Quintessential v0.5.1
 >     1 mods loaded
 ![A modded instance of Opus Magnum with a few mods added in. ](https://i.imgur.com/yLUsBT8.png)
 
