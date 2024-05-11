@@ -12,5 +12,9 @@
 - [Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez): Adds gameplay elements from "Molek Syntez", i.e. the manipulators.
 - [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
 - [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
+- [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
+- [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
+
+Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
 The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as reference, but is outdated and incompatible with Unstable Elements.
