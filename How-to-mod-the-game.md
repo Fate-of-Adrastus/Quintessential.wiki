@@ -20,7 +20,7 @@
 
 5. Download the latest version of [Quintessential.dll](https://github.com/QuintessentialOM/Quintessential/releases/latest) from github
 
-6. Replace both `Quintessential.dll` and `OpusMutatum.dll` in your Opus Magnum folder with the downloaded files
+6. Replace both `Quintessential.dll` and `OpusMutatum.exe` in your Opus Magnum folder with the downloaded files
 
 7. Run `OpusMutatum.exe` in Opus Magnum folder
 
