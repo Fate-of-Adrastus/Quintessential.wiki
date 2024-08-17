@@ -4,7 +4,7 @@
 - [FTSIGCTU](https://github.com/icwass/FTSIGCTU): Adds a number of QOL features, like mirroring parts, a track-editing tool, and more.
 - [OMG](https://github.com/ColdCalzone/Omg): A Command line utility to make GIFs from solution files.
 - [OMComments](https://github.com/icwass/OMComments): Adds the Comment glyph.
-- [CollisionPatch](https://drive.google.com/file/d/1CgqCrsoqKIHgBPfwfHwiKIJhfxfJMykp/view?usp=sharing): Makes the collision the same as newest version of the game. Zip file archived by Haxton, mod made by icwass
+- [CollisionPatch](https://drive.google.com/file/d/1N4bEFI6yK-Q5nA_ahT78Ni2SXo8Sf0zW/view?usp=sharing): Makes the collision the same as newest version of the game. Zip file archived by Haxton, mod made by icwass
 
 ### Mods that add content
 - [Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs): Adds glyphs of scaffolding that create a single instance of an atom on startup.
