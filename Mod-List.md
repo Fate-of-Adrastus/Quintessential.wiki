@@ -15,6 +15,7 @@
 - [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
 - [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
 - [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
+- [Halving Metallurgy](https://https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
