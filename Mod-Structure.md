@@ -79,3 +79,39 @@ public class ModClass : QuintessentialMod {
     }
 }
 ```
+### Quintessential Mod
+When you make a class that inherits from QuintessentialMod, four functions must be defined (but can be empty).
+- Load: String.Empty
+- PostLoad: String.Empty
+- LoadPuzzleContent: Add all your atoms, glyphs, and other stuff
+- Unload: String.Empty
+
+Here's an example of a simple mod:
+```csharp
+using Quintessential;
+
+namespace Foo;
+
+public class Foo : QuintessentialMod
+{
+    public override void Load()
+    {
+        Quintessential.Logger.Log("Hello, World!");
+    }
+
+    public override void PostLoad()
+    {
+        // Blank
+    }
+
+    public override void LoadPuzzleContent()
+    {
+        // Blank
+    }
+
+    public override void Unload()
+    {
+        // Blank
+    }
+}
+```
