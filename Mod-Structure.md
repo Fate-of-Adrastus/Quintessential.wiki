@@ -85,6 +85,7 @@ When you make a class that inherits from QuintessentialMod, four functions must 
 - PostLoad: String.Empty
 - LoadPuzzleContent: Add all your atoms, glyphs, and other stuff.
 - Unload: Call .Dispose() on any ILHooks, and clear your name from any other mod you interacted with.
+
 Here's an example of a simple mod:
 ```csharp
 using Quintessential;
