@@ -1,4 +1,4 @@
-### Library Mods
+### Library mods
 - [Brimstone](https://github.com/ErikHaag/Brimstone): An API for Quintessential of common procedures.
 ### QoL and Utitily mods
 - [Zoom Tool](https://github.com/l-Luna/ZoomTool): Allows zooming in and out of the solution editor using ctrl-comma and ctrl-dot.
