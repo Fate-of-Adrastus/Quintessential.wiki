@@ -81,10 +81,10 @@ public class ModClass : QuintessentialMod {
 ```
 ### Quintessential Mod
 When you make a class that inherits from QuintessentialMod, four functions must be defined (but can be empty).
-- Load: String.Empty
-- PostLoad: String.Empty
+- Load: Use the log function for a sanity check.
+- PostLoad: Unknown use.
 - LoadPuzzleContent: Add all your atoms, glyphs, and other stuff.
-- Unload: Call .Dispose() on any ILHooks, and clear your name from any other mod you interacted with.
+- Unload: Call .Dispose() on any ILHooks.
 
 Here's an example of a simple mod:
 ```csharp
