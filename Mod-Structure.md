@@ -80,11 +80,14 @@ public class ModClass : QuintessentialMod {
 }
 ```
 ### Quintessential Mod
-When you make a class that inherits from QuintessentialMod, four functions must be defined (but can be empty).
+When you make a class that inherits from QuintessentialMod, three methods must be defined (but can be empty).
 - Load: Use the log function for a sanity check.
-- PostLoad: Unknown use.
-- LoadPuzzleContent: Add all your atoms, glyphs, and other stuff.
+- PostLoad: Called after the game's initial loading.
 - Unload: Call .Dispose() on any ILHooks.
+
+Some other methods are also called automatically, but are optional.
+- LoadPuzzleContent: Add all your atoms, glyphs, and other stuff.
+- ApplySettings: Handle custom settings.
 
 Here's an example of a simple mod:
 ```csharp
