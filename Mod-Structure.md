@@ -42,7 +42,11 @@ To include code in your mod, create a "class library" project in Visual Studio (
 - `Mono.Cecil.dll`
 - `MonoMod.Utils.dll`
 - `MonoMod.RuntimeDetour.dll`
-Note: `MMHOOK_ModdedLightning.exe` may not be present if Opus Mutatum failed to run MonoMod. Run `OpusMutatum merge` to generate it.
+
+Note 1: `MMHOOK_ModdedLightning.exe` may not be present if Opus Mutatum failed to run MonoMod. Run `OpusMutatum merge` to generate it.
+
+Note 2: Many IDEs copy these dependencies into the build folder, this is so they can be run immediately in a normal application based setting. However this isn't a normal development setup, and you have to move the mod.dll file to a mod folder inside the Opus Magnum/Mods folder,
+get into the habit of **only moving the mod.dll file**, or even better; write some code to do that for you.
 
 Create a class that inherits from `QuintessentialMod`, and implement the abstract methods. You can use `On` and `IL` hooks to add to or modify vanilla code. See [the RuntimeDetour README](https://github.com/MonoMod/MonoMod/blob/master/README-RuntimeDetour.md) for more info.
 
