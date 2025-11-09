@@ -22,7 +22,7 @@
 - [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
 - [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
 - [Misc. Glyphs](https://github.com/ErikHaag/MiscGlyphs): A mod that adds various glyphs of dubious use and comedy
-
+- [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
 The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as reference, but is outdated and incompatible with Unstable Elements.
