@@ -122,3 +122,11 @@ public class Foo : QuintessentialMod
     }
 }
 ```
+
+## Packaging for distribution
+Mods contained in .zip folders will automatically be unzipped before the game boots up, compressing the mod folder itself will likely not work, as the unzipped folder need to have the quintessential.yaml file in the mod's root folder.
+### Windows
+In File Explorer, Navigate to your mods' folder, select Quintessential.yaml, the dll file, the Content directory, and any other vital file or folder.
+Right click and navigate to "Compress to > zip" to package up your mod, be sure to put it in an easily accessible location.
+
+### Linux
