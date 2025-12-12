@@ -17,7 +17,7 @@
 - [Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez): Adds gameplay elements from "Molek Syntez", i.e. the manipulators.
 - [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
 - [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
-- [Vacancy (Discord link)](https://discord.com/channels/278707932089155584/1238621882652033094/1244388366133493781) A mod that introduce Vaca, and glyphs that interact with it.
+- [Vacancy](https://github.com/ItsKazyan/Vacancy) A mod that introduce Vaca, and glyphs that interact with it.
 - [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
 - [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
 - [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
