@@ -67,7 +67,7 @@ and
 
 6. `cd OpusMutatum` and run `dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
 
-7. Run `mono OpusMutatum.exe intermediary` in the Opus Magnum folder.
+7. Run `mono OpusMutatum.exe strings`, then `mono OpusMutatum.exe intermediary` in the Opus Magnum folder.
 
 8. Return to the directory in Step 5 and `cd Quintessential`. Then, open  `Quintessential.csproj` in a text editor. 
 
