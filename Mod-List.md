@@ -23,6 +23,7 @@
 - [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
 - [Misc. Glyphs](https://github.com/ErikHaag/MiscGlyphs): A mod that adds various glyphs of dubious use and comedy
 - [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
+- [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
