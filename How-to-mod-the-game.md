@@ -53,25 +53,27 @@
 
 ![](https://imgur.com/arYUrG6.png)
 
-3. Download [QuintessentialFirstSetupV1.zip](https://drive.google.com/file/d/1oT8y-gVtzEMDGDo5vktolJewCWsOgxjj/view?usp=drivesdk)
+3. While you are in the `Properties` menu, go to `Compatibility` and make sure `Force the use of a specific Steam Play compatibility tool` is unchecked.
 
-4. Unzip and copy all contents to Opus Magnum folder 
+4. Download [QuintessentialFirstSetupV1.zip](https://drive.google.com/file/d/1oT8y-gVtzEMDGDo5vktolJewCWsOgxjj/view?usp=drivesdk)
+
+5. Unzip and copy all contents to Opus Magnum folder 
     1. If you’re using Steam, right-click on Opus Magnum, then select `Manage > Browse Local Files` to open local Opus Magnum folder
 
 ![](https://imgur.com/AR8k70o.png)
 
-5. In a directory that preferably isn't Opus Magnum, run  
+6. In a directory that preferably isn't Opus Magnum, run  
     `git clone https://github.com/QuintessentialOM/OpusMutatum/` 
 and 
     `git clone https://github.com/QuintessentialOM/Quintessential`. 
 
-6. `cd OpusMutatum` and run `dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
+7. `cd OpusMutatum` and run `dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
 
-7. Run `mono OpusMutatum.exe strings`, then `mono OpusMutatum.exe intermediary` in the Opus Magnum folder.
+8. Run `mono OpusMutatum.exe strings`, then `mono OpusMutatum.exe intermediary` in the Opus Magnum folder.
 
-8. Return to the directory in Step 5 and `cd Quintessential`. Then, open  `Quintessential.csproj` in a text editor. 
+9. Return to the directory in Step 5 and `cd Quintessential`. Then, open  `Quintessential.csproj` in a text editor. 
 
-8. Identify the lines that look like the following,
+10. Identify the lines that look like the following,
 
 >      <ItemGroup>
 >        <Reference Include="Ionic.Zip.Reduced">
@@ -103,16 +105,16 @@ and
 
 Changing the paths in `<HintPath>` as above. Open your Opus Magnum folder and copy the six files `Ionic.Zip.Reduced.dll`, `IntermediaryLightning.exe`, `Mono.Cecil.dll`, `MonoMod.exe`, `MonoMod.Common.dll` and `MonoMod.Utils.dll` back into your Quintessential folder. 
 
-9. Open the Quintessential directory in a terminal and run `dotnet build`. Copy the outputs from `bin/Debug/net452` into your Opus Magnum folder.
+11. Open the Quintessential directory in a terminal and run `dotnet build`. Copy the outputs from `bin/Debug/net452` into your Opus Magnum folder.
 
-10. In your Opus Magnum folder, run `mono OpusMutatum.exe`.
+12. In your Opus Magnum folder, run `mono OpusMutatum.exe`.
 
-11. If that went well, you should see several new files. The files named `ModdedLightning.bin.x86` and `ModdedLightning.bin.x86_64` are the files you will run, depending on your computer's architecture.
+13. If that went well, you should see several new files. The files named `ModdedLightning.bin.x86` and `ModdedLightning.bin.x86_64` are the files you will run, depending on your computer's architecture.
 
-12. The lower left corner of the start screen should say 
+14. The lower left corner of the start screen should say 
 >     Quintessential v0.4.0
 >     1 mods loaded
 
 ![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/Z54at61.png)
 
-13. Solutions are in the directory `~/.local/share/Opus Magnum/NonSteamUser`, custom puzzles in the `custom` subdirectory.
+15. Solutions are in the directory `~/.local/share/Opus Magnum/NonSteamUser`, custom puzzles in the `custom` subdirectory.
