@@ -25,6 +25,7 @@
 - [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
 - [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
 - [A Neu Age](https://github.com/CharlotteDaemon/A-Neu-Age) A campaign for the Neuvolics mod.
+- [MetalQuintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.  
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
