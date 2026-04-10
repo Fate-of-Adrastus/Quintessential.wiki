@@ -26,7 +26,7 @@
 - [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
 - [A Neu Age](https://github.com/CharlotteDaemon/A-Neu-Age) A campaign for the Neuvolics mod.
 - [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
-- [Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions) A mod that adds glyphs and transmutations that only a cheshire alchemist would understand  
+- [Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions) A mod that adds glyphs and atoms that only a cheshire alchemist would understand  
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
