@@ -71,7 +71,7 @@ and
 
 8. Run `mono OpusMutatum.exe strings`, then `mono OpusMutatum.exe intermediary` in the Opus Magnum folder.
 
-9. Return to the directory in Step 5 and `cd Quintessential`. Then, open  `Quintessential.csproj` in a text editor. 
+9. Return to the directory in Step 6 and `cd Quintessential`. Then, open  `Quintessential.csproj` in a text editor. 
 
 10. Identify the lines that look like the following,
 
