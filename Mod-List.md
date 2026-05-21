@@ -29,6 +29,7 @@
 - [Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions) A mod that adds glyphs and atoms that only a cheshire alchemist would understand  
 - [Disjoint Alchemy](https://github.com/cloverpepsi/DisjointAlchemy) A (short) campaign focused on puzzles with disjoint reagents and products.
 - [Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes): Adds the "Ordinals", cardinal-like elements with "diagonal" cardinality.
+
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
 The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as reference, but is outdated and incompatible with Unstable Elements.
