@@ -30,6 +30,8 @@
 - [Disjoint Alchemy](https://github.com/cloverpepsi/DisjointAlchemy) A (short) campaign focused on puzzles with disjoint reagents and products.
 - [Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes): A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.
 - [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
+- [Extransmutations](https://github.com/Iris-xii/Extransmutations): Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.
+- [Extransmutations Journal](https://github.com/Iris-xii/ExtransmutationsJournal): Small puzzle pack focused mostly on Extransmutations, along with a plethora of other supporting mods.
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
