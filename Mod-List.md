@@ -38,3 +38,12 @@
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
 The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as reference, but is outdated and incompatible with Unstable Elements.
+
+### Not Quite Mods (Outside tools that help with making or using mods)
+- [Opus Magnum Puzzle Editor](https://kotritrona.github.io/opusmagnum-puzzle-editor/ompuzzle.html): A website that can edit or generate puzzle files to get around restriction the in game editor has, or even make production puzzles.
+- [Opus Magnum Stoichiometry Calculator](https://erikhaag.github.io/OpusMagnumStoichiometry/): A website you can use to calculate transmutations (both vanilla and modded).
+- [Fenhl OM Official Molecule Database](https://mol.fenhl.net/molecules): A website that contains every named and unnamed molecule from every official puzzle, competition, or event hosted by the discord server.
+- [Opus Magnum Periodic Table](https://erikhaag.github.io/Opus-Magnum-Periodic-Table/): A (mostly up to date) chart of atoms from mods.
+- [Opus Magnum Modded Molecule Builder](https://erikhaag.github.io/Opus-Magnum-Molecule-Builder/): A website cataloguing every vanilla and modded atom that lets you create molecules with them, and export as picture or svg.
+- [Opus Magnum Molecule Builder Builder](https://scratch.mit.edu/projects/1327663680/): A tool made for Opus Magnum Modded Molecule Builder to make setting up initial molecule structures easier, be for copying them over to place the bond structure.
+- [Opus Magnum Assets](https://github.com/ErikHaag/Opus-Magnum-Assets): The shared resources that OMMMB, OMPT, and OMSC all use.
