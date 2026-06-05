@@ -52,3 +52,4 @@ The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as referenc
 - [Opus Magnum Modded Molecule Builder (aka OMMMB)](https://erikhaag.github.io/Opus-Magnum-Molecule-Builder/): A website cataloguing every vanilla and modded atom that lets you create molecules with them, and export as picture or svg.
 - [Opus Magnum Molecule Builder Builder (aka OMMBB)](https://scratch.mit.edu/projects/1327663680/): A tool made for Opus Magnum Modded Molecule Builder to make setting up initial molecule structures easier, befor copying them over to place the bond structure.
 - [Opus Magnum Assets](https://github.com/ErikHaag/Opus-Magnum-Assets): The shared resources that OMMMB, OMPT, and OMSC all use.
+- [Opus Magnum Glyph Tool (aka OMGT)](https://github.com/Iris-xii/omgt): A Godot "game" that quickly generates stroke and glow textures for custom glyphs
