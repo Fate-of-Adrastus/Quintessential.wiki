@@ -123,14 +123,6 @@ public class Foo : QuintessentialMod
 }
 ```
 
-## External tools
-
-Making mods can be a real challenge, these are some useful tools to aid you.
-
-* C# decompiler, for example [ILSpy](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.ILSpy).
-* [Glyph glow and stoke generator, by Iris](https://github.com/Iris-xii/omgt)
-
-
 ## Packaging for distribution
 Mods contained in .zip folders will automatically be unzipped before the game boots up, compressing the mod folder itself will likely not work, as the unzipped folder needs to have the quintessential.yaml file in the mod's root folder.
 ### Windows
