@@ -10,30 +10,35 @@
 - [CollisionPatch](https://drive.google.com/file/d/1N4bEFI6yK-Q5nA_ahT78Ni2SXo8Sf0zW/view?usp=sharing): Makes the collision the same as newest version of the game. Zip file archived by Haxton, mod made by icwass
 - [Alchemi-Net](https://discord.com/channels/278707932089155584/1238621882652033094/1246243544084119622): Adds a [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser, allowing you to browse [events](https://gopher.floodgap.com/gopher/gw?a=events.critelli.technology) in-game.
 
-### Mods that add content
-- [Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs): Adds glyphs of scaffolding that create a single instance of an atom on startup.
+### Campaign/Journal Mods
+- [A Neu Age](https://github.com/CharlotteDaemon/A-Neu-Age) A campaign for the Neuvolics mod.
+- [A World At War, Prelude Journal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512502104332173493): Page 2 of Wartime Alchemy, a journal meant as a prelude to a bigger project.
+- [Disjoint Alchemy](https://github.com/cloverpepsi/DisjointAlchemy) A (short) campaign focused on puzzles with disjoint reagents and products.
+- [Extransmutations Journal](https://github.com/Iris-xii/ExtransmutationsJournal): Small puzzle pack focused mostly on Extransmutations, along with a plethora of other supporting mods.
+- [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
+- [The Campain (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512504171931369712): A short joke campaign using vanilla mechanics only. Happy late april fools.
+- [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
+
+### Atom focused mods
+- [Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions) A mod that adds glyphs and atoms that only a cheshire alchemist would understand  
+- [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
+- [Extransmutations](https://github.com/Iris-xii/Extransmutations): Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.
+- [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
+- [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
+- [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
+- [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
+- [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
+- [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
+- [Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes): A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.
 - [Unstable Elements](https://github.com/l-Luna/UnstableElements): Adds unstable Aether and Uranium atoms, and a glyph for producing Uranium.
+- [Vacancy (Discord link)](https://discord.com/channels/278707932089155584/1238621882652033094/1244388366133493781) A mod that introduce Vaca, and glyphs that interact with it.
+
+### Other Content Mods
 - [Embrace Infinifactory](https://github.com/icwass/EmbraceInfinifactory): Adds gameplay elements from "Infinifactory", like welders and conveyor belts.
 - [Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez): Adds gameplay elements from "Molek Syntez", i.e. the manipulators.
-- [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
-- [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
-- [Vacancy (Discord link)](https://discord.com/channels/278707932089155584/1238621882652033094/1244388366133493781) A mod that introduce Vaca, and glyphs that interact with it.
-- [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
-- [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
-- [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
+- [Extransmissions](https://github.com/Iris-xii/Extransmissions): An experimental mod that adds ways to randomize inputs and outputs.
 - [Misc. Glyphs](https://github.com/ErikHaag/MiscGlyphs): A mod that adds various glyphs of dubious use and comedy
-- [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
-- [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
-- [A Neu Age](https://github.com/CharlotteDaemon/A-Neu-Age) A campaign for the Neuvolics mod.
-- [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
-- [Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions) A mod that adds glyphs and atoms that only a cheshire alchemist would understand  
-- [Disjoint Alchemy](https://github.com/cloverpepsi/DisjointAlchemy) A (short) campaign focused on puzzles with disjoint reagents and products.
-- [Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes): A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.
-- [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
-- [Extransmutations](https://github.com/Iris-xii/Extransmutations): Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.
-- [Extransmutations Journal](https://github.com/Iris-xii/ExtransmutationsJournal): Small puzzle pack focused mostly on Extransmutations, along with a plethora of other supporting mods.
-- [A World At War, Prelude Journal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512502104332173493): Page 2 of Wartime Alchemy, a journal meant as a prelude to a bigger project.
-- [The Campain (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512504171931369712): A short joke campaign using vanilla mechanics only. Happy late april fools.
+- [Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs): Adds glyphs of scaffolding that create a single instance of an atom on startup.
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
