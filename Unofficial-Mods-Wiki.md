@@ -19,13 +19,13 @@ Glyphs are capable of having cells of multiple types, and I will be distinguishi
 
 Glyphs will also have the hexes described as H (for hex) 1-N, with N being the number of hexes of course, in order of top left to bottom right.
 ## General Definitions:
-# Metallicity:
+### Metallicity:
 - Metallicity is a general property of all metal atoms and quix. It is used for multiple operations, and currently sits at a scale of -6 (anti-gold [AlchInv]) to 6.5 (Osmium [HM]). The standard 6 metals range from 1-6, Lead-Gold, with standard quicksilver being 1 metallicity as well.
 
 # Alchemical Inversions (AlchInv Abbrev.)
 ## Atoms
 ## Glyphs
-# Glyph of Concatenation
+### Glyph of Concatenation
 ![Glyph-Concat-Image](https://i.imgur.com/MjjiKS4.png)
 - Hex Definitions:
   - H1-OI: See functions.
