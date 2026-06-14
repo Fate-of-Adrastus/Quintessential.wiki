@@ -56,3 +56,26 @@ Glyphs will also have the hexes described as H (for hex) 1-N, with N being the n
 - Function:
   - The Glyph of Corrosion accepts an anti-metal and a base metal (it MUST be one anti metal and one base metal), and outputs a metal that is their sum. 
   - Special interaction: If you combine a metal with it's anti-metal counterpart, it produces yttrium, which is necessary to use concatenation.
+
+# Neuvolics (NV Abbrev.)
+## Atoms
+## Glyphs
+### Glyph of Consolidation
+![Glyph-Consol-Image](https://i.imgur.com/34d8G9k.png)
+- Hex Definitions:
+  - H1-IH: Accepts Gelaron or Frixon, opposite to hex 3.
+  - H2-OI: Outputs Zephiron
+  - H3-IH: Accepts Gelaron or Frixon, opposite to hex 1.
+
+### Glyph of Fixation
+![Glyph-Fixate-Image](https://i.imgur.com/65ixg1K.png)
+- Hex Definitions:
+  - H1-OI: See Functions.
+  - H2-NO: Empty hex that allows other pieces to be placed on it.
+  - H3-NO: Empty hex that allows other pieces to be placed on it.
+  - H4-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
+  - H5-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
+  - H6-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
+  - H7-NO: Empty hex that allows other pieces to be placed on it.
+  - H8-NO: Empty hex that allows other pieces to be placed on it.
+  - H9-OI: Outputs Zephiron.
