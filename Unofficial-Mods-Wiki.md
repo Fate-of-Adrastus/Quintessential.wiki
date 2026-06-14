@@ -17,8 +17,20 @@ Glyphs are capable of having cells of multiple types, and I will be distinguishi
 - D: if D is the second letter this means the cell is a "dead" cell, which does nothing but take up a space.
 - O: if O is the second letter, this means the cell is some other thing, in which will be described in more detail.
 
-# Alchemical Inversions
+Glyphs will also have the hexes described as H (for hex) 1-N, with N being the number of hexes of course, in order of top left to bottom right.
+## General Definitions:
+# Metallicity:
+- Metallicity is a general property of all metal atoms and quix. It is used for multiple operations, and currently sits at a scale of -6 (anti-gold [AlchInv]) to 6.5 (Osmium [HM]). The standard 6 metals range from 1-6, Lead-Gold, with standard quicksilver being 1 metallicity as well.
+
+# Alchemical Inversions (AlchInv Abbrev.)
 ## Atoms
 ## Glyphs
 # Glyph of Concatenation
-![Glyph-Concat-Image](https://imgur.com/a/vnH1w5R)
+![Glyph-Concat-Image](https://i.imgur.com/MjjiKS4.png)
+- Hex Definitions:
+  - H1-OI: See functions.
+  - H2-IH: Accepts any metal atom from vanilla or from AlchInv, must be bonded to another metal atom that is being inputted into hex 3.
+  - H3-IH: Accepts any metal atom from vanilla or from AlchInv, must be bonded to another metal atom that is being inputted into hex 2.
+  - H4-IH: Accepts Yttrium only.
+- Function:
+  - The Glyph of Concatenation takes 2 bonded metal atoms and does simple metallicity math, adding together the metallicities to output a single metal of equivalent combined metallicity with hex 1. In order to trigger, there must as well be a yttrium available to consume on hex 4.
