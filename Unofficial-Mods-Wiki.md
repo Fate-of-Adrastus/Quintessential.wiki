@@ -18,9 +18,14 @@ Glyphs are capable of having cells of multiple types, and I will be distinguishi
 - O: if O is the second letter, this means the cell is some other thing, in which will be described in more detail.
 
 Glyphs will also have the hexes described as H (for hex) 1-N, with N being the number of hexes of course, in order of top left to bottom right.
+
 ## General Definitions:
+
 ### Metallicity:
 - Metallicity is a general property of all metal atoms and quix. It is used for multiple operations, and currently sits at a scale of -6 (anti-gold [AlchInv]) to 6.5 (Osmium [HM]). The standard 6 metals range from 1-6, Lead-Gold, with standard quicksilver being 1 metallicity as well.
+
+### MetalV:
+- MetalV, or Metal (Vanilla) is a shorthand for any metal found in the base game.
 
 # Alchemical Inversions (AlchInv Abbrev.)
 ## Atoms
@@ -34,3 +39,20 @@ Glyphs will also have the hexes described as H (for hex) 1-N, with N being the n
   - H4-IH: Accepts Yttrium only.
 - Function:
   - The Glyph of Concatenation takes 2 bonded metal atoms and does simple metallicity math, adding together the metallicities to output a single metal of equivalent combined metallicity with hex 1. In order to trigger, there must as well be a yttrium available to consume on hex 4.
+
+### Glyph of Conglomeration
+![Glyph-Conglom-Image](https://i.imgur.com/RYJ6JSf.png)
+- Hex Definitions:
+  - H1-OI: Outputs Tenebrivex.
+  - H2-IH: Accepts Vitae or Mors, opposite to hex 3. 
+  - H3-IH: Accepts Vitae or Mors, opposite to hex 2.
+
+### Glyph of Corrosion
+![Glyph-Corros-Image](https://i.imgur.com/lmz9cGa.png)
+- Hex Definitions:
+  - H1-IH: Accepts An Anti-Metal or MetalV, opposite to hex 3.
+  - H2-OI: See Function.
+  - H3-IH: Accepts An Anti-Metal or MetalV, opposite to hex 1.
+- Function:
+  - The Glyph of Corrosion accepts an anti-metal and a base metal (it MUST be one anti metal and one base metal), and outputs a metal that is their sum. 
+  - Special interaction: If you combine a metal with it's anti-metal counterpart, it produces yttrium, which is necessary to use concatenation.
