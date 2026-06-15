@@ -17,7 +17,7 @@ Glyphs are capable of having cells of multiple types, and I will be distinguishi
 - D: if D is the second letter this means the cell is a "dead" cell, which does nothing but take up a space.
 - O: if O is the second letter, this means the cell is some other thing, in which will be described in more detail.
 
-Glyphs will also have the hexes described as H (for hex) 1-N, with N being the number of hexes of course, in order of top left to bottom right.
+Glyphs will also have the hexes described as 1-N, with N being the number of hexes of course, in order of top left to bottom right.
 
 ## General Definitions:
 
@@ -29,30 +29,48 @@ Glyphs will also have the hexes described as H (for hex) 1-N, with N being the n
 
 # Alchemical Inversions (AlchInv Abbrev.)
 ## Atoms
+### Anti-Copper 
+![AlchInv-Anticopper](https://i.imgur.com/uRYYNrM.png)
+
+### Anti-Gold 
+![AlchInv-Antigold](https://i.imgur.com/DRAuUKd.png)
+
+### Anti-Iron
+![AlchInv-Antiiron](https://i.imgur.com/kDoiDNZ.png)
+
+### Anti-Lead
+![AlchInv-Antilead](https://i.imgur.com/Rl63jHn.png)
+
+### Anti-Silver
+![AlchInv-Antisilver](https://i.imgur.com/WTZmun8.png)
+
+## Anti-Tin
+![AlchInv-Antitin](https://i.imgur.com/Cm9ELLF.png)
+
 ## Glyphs
 ### Glyph of Concatenation
 ![Glyph-Concat-Image](https://i.imgur.com/MjjiKS4.png)
 - Hex Definitions:
-  - H1-OI: See functions.
-  - H2-IH: Accepts any metal atom from vanilla or from AlchInv, must be bonded to another metal atom that is being inputted into hex 3.
-  - H3-IH: Accepts any metal atom from vanilla or from AlchInv, must be bonded to another metal atom that is being inputted into hex 2.
-  - H4-IH: Accepts Yttrium only.
+  - 1-OI: See functions.
+  - 2-IH: Accepts any metal atom from vanilla or from AlchInv, must be bonded to another metal atom that is being inputted into hex 3.
+  - 3-IH: Accepts any metal atom from vanilla or from AlchInv, must be bonded to another metal atom that is being inputted into hex 2.
+  - 4-IH: Accepts Yttrium only.
 - Function:
   - The Glyph of Concatenation takes 2 bonded metal atoms and does simple metallicity math, adding together the metallicities to output a single metal of equivalent combined metallicity with hex 1. In order to trigger, there must as well be a yttrium available to consume on hex 4.
 
 ### Glyph of Conglomeration
 ![Glyph-Conglom-Image](https://i.imgur.com/RYJ6JSf.png)
 - Hex Definitions:
-  - H1-OI: Outputs Tenebrivex.
-  - H2-IH: Accepts Vitae or Mors, opposite to hex 3. 
-  - H3-IH: Accepts Vitae or Mors, opposite to hex 2.
+  - 1-OI: Outputs Tenebrivex.
+  - 2-IH: Accepts Vitae or Mors, opposite to hex 3. 
+  - 3-IH: Accepts Vitae or Mors, opposite to hex 2.
 
 ### Glyph of Corrosion
 ![Glyph-Corros-Image](https://i.imgur.com/lmz9cGa.png)
 - Hex Definitions:
-  - H1-IH: Accepts An Anti-Metal or MetalV, opposite to hex 3.
-  - H2-OI: See Function.
-  - H3-IH: Accepts An Anti-Metal or MetalV, opposite to hex 1.
+  - 1-IH: Accepts An Anti-Metal or MetalV, opposite to hex 3.
+  - 2-OI: See Function.
+  - 3-IH: Accepts An Anti-Metal or MetalV, opposite to hex 1.
 - Function:
   - The Glyph of Corrosion accepts an anti-metal and a base metal (it MUST be one anti metal and one base metal), and outputs a metal that is their sum. 
   - Special interaction: If you combine a metal with it's anti-metal counterpart, it produces yttrium, which is necessary to use concatenation.
@@ -63,19 +81,19 @@ Glyphs will also have the hexes described as H (for hex) 1-N, with N being the n
 ### Glyph of Consolidation
 ![Glyph-Consol-Image](https://i.imgur.com/34d8G9k.png)
 - Hex Definitions:
-  - H1-IH: Accepts Gelaron or Frixon, opposite to hex 3.
-  - H2-OI: Outputs Zephiron
-  - H3-IH: Accepts Gelaron or Frixon, opposite to hex 1.
+  - 1-IH: Accepts Gelaron or Frixon, opposite to hex 3.
+  - 2-OI: Outputs Zephiron
+  - 3-IH: Accepts Gelaron or Frixon, opposite to hex 1.
 
 ### Glyph of Fixation
 ![Glyph-Fixate-Image](https://i.imgur.com/65ixg1K.png)
 - Hex Definitions:
-  - H1-OI: See Functions.
-  - H2-NO: Empty hex that allows other pieces to be placed on it.
-  - H3-NO: Empty hex that allows other pieces to be placed on it.
-  - H4-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
-  - H5-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
-  - H6-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
-  - H7-NO: Empty hex that allows other pieces to be placed on it.
-  - H8-NO: Empty hex that allows other pieces to be placed on it.
-  - H9-OI: Outputs Zephiron.
+  - 1-OI: See Functions.
+  - 2-NO: Empty hex that allows other pieces to be placed on it.
+  - 3-NO: Empty hex that allows other pieces to be placed on it.
+  - 4-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
+  - 5-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
+  - 6-IH: Takes Frixon, Gelaron, or a Neumetal. See Functions for more.
+  - 7-NO: Empty hex that allows other pieces to be placed on it.
+  - 8-NO: Empty hex that allows other pieces to be placed on it.
+  - 9-OI: Outputs Zephiron.
