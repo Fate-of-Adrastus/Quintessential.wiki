@@ -29,23 +29,39 @@ Glyphs will also have the hexes described as 1-N, with N being the number of hex
 
 # Alchemical Inversions (AlchInv Abbrev.)
 ## Atoms
-### Anti-Copper 
+### Anti-Metals
+- Anti-Copper [anti-metal]
+
 ![AlchInv-Anticopper](https://i.imgur.com/uRYYNrM.png)
 
-### Anti-Gold 
+- Anti-Gold 
+
 ![AlchInv-Antigold](https://i.imgur.com/DRAuUKd.png)
 
-### Anti-Iron
+- Anti-Iron
+
 ![AlchInv-Antiiron](https://i.imgur.com/kDoiDNZ.png)
 
-### Anti-Lead
+- Anti-Lead
+
 ![AlchInv-Antilead](https://i.imgur.com/Rl63jHn.png)
 
-### Anti-Silver
+- Anti-Silver
+
 ![AlchInv-Antisilver](https://i.imgur.com/WTZmun8.png)
 
-## Anti-Tin
+- Anti-Tin
+
 ![AlchInv-Antitin](https://i.imgur.com/Cm9ELLF.png)
+
+### The Weird Ones
+- Tenebrivex
+
+![AlchInv-Tenebrivex](https://i.imgur.com/bZPdppE.png)
+
+- Yttrium
+
+![AlchInv-Yttrium](https://i.imgur.com/M5SJzks.png)
 
 ## Glyphs
 ### Glyph of Concatenation
