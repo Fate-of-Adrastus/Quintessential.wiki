@@ -37,7 +37,7 @@
 ### Other Content Mods
 - [Embrace Infinifactory](https://github.com/icwass/EmbraceInfinifactory): Adds gameplay elements from "Infinifactory", like welders and conveyor belts.
 - [Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez): Adds gameplay elements from "Molek Syntez", i.e. the manipulators.
-- [Extransmissions](https://github.com/Iris-xii/Extransmissions): An experimental mod that adds ways to randomize inputs and outputs.
+- [Extrawners](https://github.com/Iris-xii/Extrawners): A mod that adds random inputs and multi-outputs, computation-like rules, catalysts and more. Mostly supersedes [Extransmissions](https://github.com/Iris-xii/Extransmissions).
 - [Misc. Glyphs](https://github.com/ErikHaag/MiscGlyphs): A mod that adds various glyphs of dubious use and comedy
 - [Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs): Adds glyphs of scaffolding that create a single instance of an atom on startup.
 
