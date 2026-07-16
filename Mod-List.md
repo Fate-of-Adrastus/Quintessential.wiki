@@ -45,7 +45,7 @@ Check out projects tagged with [quintessential-mod](https://github.com/topics/qu
 
 The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as reference, but is outdated and incompatible with Unstable Elements.
 
-### Not Quite Mods (Outside tools that help with making or using mods)
+### External webtools and programs
 - [Opus Magnum Puzzle Editor (aka OMPuzzle)](https://kotritrona.github.io/opusmagnum-puzzle-editor/ompuzzle.html): A website that can edit or generate puzzle files to get around restriction the in game editor has, or even make production puzzles.
 - [Opus Magnum Stoichiometry Calculator (aka OMSC)](https://erikhaag.github.io/OpusMagnumStoichiometry/): A website you can use to calculate transmutations (both vanilla and modded).
 - [Fenhl OM Official Molecule Database](https://mol.fenhl.net/molecules): A website that contains every named and unnamed molecule from every official puzzle, competition, or event hosted by the discord server.
