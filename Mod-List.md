@@ -24,6 +24,7 @@
 - [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
 - [Extransmutations](https://github.com/Iris-xii/Extransmutations): Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.
 - [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
+- [Impetallurgy](https://github.com/andytampan/Impetallurgy): Added an alternate sets of organic metal with glyph able to transmute both of them.
 - [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
 - [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
 - [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
