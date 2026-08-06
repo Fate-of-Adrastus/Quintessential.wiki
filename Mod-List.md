@@ -32,10 +32,10 @@
 - [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
 - [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
 - [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
+- [True Salt](https://github.com/cloverpepsi/TrueSalt): Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.
 - [Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes): A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.
 - [Unstable Elements](https://github.com/l-Luna/UnstableElements): Adds unstable Aether and Uranium atoms, and a glyph for producing Uranium.
 - [Vacancy (Discord link)](https://discord.com/channels/278707932089155584/1238621882652033094/1244388366133493781) A mod that introduce Vaca, and glyphs that interact with it.
-- [True Salt](https://github.com/cloverpepsi/TrueSalt): Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.
 
 ### Other Content Mods
 - [Embrace Infinifactory](https://github.com/icwass/EmbraceInfinifactory): Adds gameplay elements from "Infinifactory", like welders and conveyor belts.
