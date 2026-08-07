@@ -50,6 +50,7 @@ The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as referenc
 
 ### External webtools and programs
 - [The Official Unofficial Modding Server](https://discord.gg/G4R2vNxqmX)
+- [Opus Magnum Mapping](https://github.com/Fate-of-Adrastus/om_mappings/blob/main/named/mappings_previous_0.1.0.txt) A mapping dictionary of the ingame code
 - [Opus Magnum Puzzle Editor (aka OMPuzzle)](https://kotritrona.github.io/opusmagnum-puzzle-editor/ompuzzle.html): A website that can edit or generate puzzle files to get around restriction the in game editor has, or even make production puzzles.
 - [Opus Magnum Stoichiometry Calculator (aka OMSC)](https://erikhaag.github.io/OpusMagnumStoichiometry/): A website you can use to calculate transmutations (both vanilla and modded).
 - [Fenhl OM Official Molecule Database](https://mol.fenhl.net/molecules): A website that contains every named and unnamed molecule from every official puzzle, competition, or event hosted by the discord server.
