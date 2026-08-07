@@ -118,3 +118,6 @@ Changing the paths in `<HintPath>` as above. Open your Opus Magnum folder and co
 ![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/Z54at61.png)
 
 15. Solutions are in the directory `~/.local/share/Opus Magnum/NonSteamUser`, custom puzzles in the `custom` subdirectory.
+
+# Mac
+Similar to Linux, see specific instructions here: [Instructions for Mac](https://docs.google.com/document/d/18V8UPv3-vZikv3cJir5w6uJ3PQZFJ2O43jOpfEwDp7Q/edit?tab=t.0)
