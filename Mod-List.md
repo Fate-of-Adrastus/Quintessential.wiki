@@ -50,7 +50,7 @@ Check out projects tagged with [quintessential-mod](https://github.com/topics/qu
 The [TestMod](https://github.com/l-Luna/OMTestMod) is also available as reference, but is outdated and incompatible with Unstable Elements.
 
 ### External webtools and programs
-- [The Official Unofficial Modding Server](https://discord.gg/G4R2vNxqmX)
+- [The Official Unofficial Modding Server](https://discord.gg/G4R2vNxqmX) for if you need help installing mods, setting up your mod loader, want help creating a mod, or just want to talk about mods in general.
 - [Opus Magnum Mapping](https://github.com/Fate-of-Adrastus/om_mappings/blob/main/named/mappings_previous_0.1.0.txt) A mapping dictionary of the ingame code
 - [Opus Magnum Puzzle Editor (aka OMPuzzle)](https://kotritrona.github.io/opusmagnum-puzzle-editor/ompuzzle.html): A website that can edit or generate puzzle files to get around restriction the in game editor has, or even make production puzzles.
 - [Opus Magnum Stoichiometry Calculator (aka OMSC)](https://erikhaag.github.io/OpusMagnumStoichiometry/): A website you can use to calculate transmutations (both vanilla and modded).
