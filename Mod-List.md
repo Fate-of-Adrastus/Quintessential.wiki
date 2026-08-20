@@ -27,7 +27,7 @@
 - [Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions) A mod that adds glyphs and atoms that only a cheshire alchemist would understand  
 - [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
 - [Extransmutations](https://github.com/Iris-xii/Extransmutations): Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.
-- [False Aether](https://github.com/ErikHaag/FalseAether): Adds new versions of salt and animismus (soon will have new cardinals too)
+- [False Aether](https://github.com/ErikHaag/FalseAether): Adds new versions of salt, cardinals, and animismus.
 - [Fanolytics](https://github.com/Oekshum/Fanolytics): Adds atoms that respect the symmetries of the Fano plane.
 - [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
 - [Impetallurgy](https://github.com/andytampan/Impetallurgy): Added an alternate sets of organic metal, along with unique glyphs to handle both substance
