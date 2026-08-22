@@ -33,6 +33,7 @@
 - [Impetallurgy](https://github.com/andytampan/Impetallurgy): Added an alternate sets of organic metal, along with unique glyphs to handle both substance
 - [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
 - [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
+- [Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0): Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.
 - [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
 - [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
 - [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
