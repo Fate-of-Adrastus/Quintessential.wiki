@@ -33,9 +33,11 @@
 - [Impetallurgy](https://github.com/andytampan/Impetallurgy): Added an alternate sets of organic metal, along with unique glyphs to handle both substance
 - [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
 - [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
+- [Origami](https://github.com/Hi30MC/origami): Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.
 - [Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0): Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.
 - [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
 - [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
+- [Sennmetals](https://github.com/Hi30MC/sennmetals): A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.
 - [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
 - [True Salt](https://github.com/cloverpepsi/TrueSalt): Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.
 - [Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes): A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.
