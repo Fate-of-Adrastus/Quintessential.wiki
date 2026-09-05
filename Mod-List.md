@@ -19,6 +19,7 @@
 - [Disjoint Alchemy](https://github.com/cloverpepsi/DisjointAlchemy) A (short) campaign focused on puzzles with disjoint reagents and products.
 - [Extransmutations Journal](https://github.com/Iris-xii/ExtransmutationsJournal): Small puzzle pack focused mostly on Extransmutations, along with a plethora of other supporting mods.
 - [Exploring Impetal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1532682652786888826): A small journal for impetal
+- [Investigation (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1545560930325106809) A very small journal involving True Animismus and Fluxismus 
 - [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
 - [The Campain (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512504171931369712): A short joke campaign using vanilla mechanics only. Happy late april fools.
 - [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
