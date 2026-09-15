@@ -33,6 +33,7 @@
 - [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
 - [Impetallurgy](https://github.com/andytampan/Impetallurgy): Added an alternate sets of organic metal, along with unique glyphs to handle both substance
 - [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
+- [Miraculum Edere](https://github.com/IAmBored141/MiraculumEdere): Miraculum Edere is a content mod for Opus Magnum, attempting to unify the mods of others into a singular package, whilst also adding its own content to fill in the gaps. This mod is not recommended for your first venture into modding, due to how many dependancies it has and how many it will likely have in the future. It is recommended to be familiar with the dependant mods first before downloading this mod.
 - [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
 - [Origami](https://github.com/Hi30MC/origami): Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.
 - [Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0): Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.
