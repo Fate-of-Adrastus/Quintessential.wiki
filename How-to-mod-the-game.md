@@ -1,47 +1,49 @@
 # Windows
 1. Change to the previous build
-    1. If you’re using Steam, right-click on Opus Magnum
+    1. If you’re using Steam, select Opus Magnum, click on Manage ( *gear icon* ) 
     2. Select `Properties`
-    3. Select `Betas`, select `previous - Public default branch` from the dropdown menu
+    3. Select `Game Versions & Betas`, then select `community-edition`
 
-![](https://imgur.com/AEw9urd.png)
+![select_properties.png](./General/select_properties.png)
 
-![](https://imgur.com/arYUrG6.png)
+![select_community_edition.png](./General/select_community_edition.png)
 
-2. Download [QuintessentialFirstSetupV1.zip](https://drive.google.com/file/d/1oT8y-gVtzEMDGDo5vktolJewCWsOgxjj/view?usp=drivesdk)
-
-3. Unzip and copy all contents to Opus Magnum folder 
+2. Copy the Opus Magnum folder to a new folder ( we'll call this the *game folder* )  
 
     If you’re using Steam, right-click on Opus Magnum, then select `Manage > Browse Local Files` to open local Opus Magnum folder
 
-![](https://imgur.com/AR8k70o.png)
+![browse_local_files.png](./General/browse_local_files.png)
 
-4. Download the latest version of [OpusMutatum.exe](https://github.com/QuintessentialOM/OpusMutatum/releases/latest) from github
+3. Download [MutatumSetupKit.zip](https://github.com/Fate-of-Adrastus/OpusMutatum/releases/latest) and copy all contents to the *game folder*
 
-5. Download the latest version of [Quintessential.dll](https://github.com/QuintessentialOM/Quintessential/releases/latest) from github
+<!--4. Download the latest version of [Intermediary](https://github.com/QuintessentialOM/om_mappings/tree/main/intermediary) mappings ( or the one for your game version ).-->
 
-6. Replace both `Quintessential.dll` and `OpusMutatum.exe` in your Opus Magnum folder with the downloaded files
+<!--5. Download the latest version of [Named]() mappings.-->
 
-7. Run `OpusMutatum.exe` in Opus Magnum folder
+4. Run `OpusMutatum.exe`
 
-8. If everything went well, there should be a file named `ModdedLightning.exe`. That is the modded instance of the game. Run it. 
+5. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) ( all 3 zip files ) and add them to the modded/Mods folder in the *game folder*
+
+6. Once you run `OpusMutatum.exe` the next time, the game should start with mods
 
     The lower left corner of the start screen should say:
->     Quintessential v0.5.1 (or later!)
->     1 mods loaded
-![A modded instance of Opus Magnum with a few mods added in. ](https://i.imgur.com/yLUsBT8.png)
+>     Quintessential v0.7.0 (or later!)
+>     3 mods loaded
+![A modded instance of Opus Magnum with a few mods added in. ](./General/loaded_mods.png)
 
-9. Now that you have a modded game, [add some mods](https://github.com/QuintessentialOM/Quintessential/wiki/Mod-List). 
+7. Now that you have a modded game, [add some mods](Mod-List). 
     1. Download a zip file from the link. You should download the release, not the source code. 
-![You should download the release, not the source code.](https://github.com/QuintessentialOM/Quintessential/assets/13237198/3f6c7e64-f7d8-4395-8319-d7ca9d72717c)
-    2. Place it into `Opus Magnum\Mods` folder that has been generated
+![You should download the release, not the source code.](./General/release_not_source.png)
+    2. Place it into `modded\Mods` folder that has been generated
     3. Run the modded instance
 10. The custom puzzles and solutions will be saved in: 
-    * Puzzles: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\NonSteamUser\custom\`
-    * Solutions: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\NonSteamUser\`
+    * Puzzles: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\Modded\custom\`
+    * Solutions: `C:\Users\[YOU]\Documents\My Games\Opus Magnum\Modded\`
 
 # Linux
 
+Todo
+<!--
 1. Your dependencies are `mono` and `dotnet`. You can follow this guide to get `dotnet` on Linux : [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux). Note that you require both the sdk to build.
 
 2. Change to the previous build
