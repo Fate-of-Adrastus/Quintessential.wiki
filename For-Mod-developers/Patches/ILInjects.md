@@ -20,7 +20,7 @@ This includes your own methods.<br>
 Aditionally you must not call IL methods from game methods since they won't be present in the modded game.
 
 It's also recommended get a handy tool like ILSpy or dnSpy to look around in your target method:<br>
-![IL_lookaround.png](./IL_lookaround.png)
+![IL_lookaround.png](./For-Mod-developers/Patches/IL_lookaround.png)
 
 ### Looking Around
 

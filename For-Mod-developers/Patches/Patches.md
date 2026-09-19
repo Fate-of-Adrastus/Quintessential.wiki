@@ -7,8 +7,8 @@ A patch class should have a name like: `patch_PatchedClass`.<br>
 They must only be abstract if the targeted class is abstract, and they should public.<br>
 They can also target structs but the patch should be a struct in this case.
 
-It's not nescasarry but recommended to follow this convention even when the patched class belongs to the namespace or is nested.
-In this case one must use the `[MonoModPatch]` attribute like:
+It's not nescasarry but recommended to follow this convention even when the patched class<br>
+belongs to a namespace or is nested. In this case however one must use the `[MonoModPatch]` attribute like:
 ```c#
 using MonoMod;
 
