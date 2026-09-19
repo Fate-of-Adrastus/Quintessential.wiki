@@ -36,7 +36,7 @@ Only generate the string dumping if one doesn't already exist for the given game
 ```
 * intermediary --onlyOnChange
 ```
-Generates many of the intermediary assemblies requered for modding.<br>
+Generates many of the intermediary assemblies required for modding.<br>
 Note: *`If you update the mapping files you have to re-run this step. For this remove --onlyOnChange.`*
 #### --onlyOnChange:
 Only generate the assemblies if they don't already exist for the given game version.
@@ -50,7 +50,7 @@ Note: *`If you add new non-code mods you might have to re-run this step. For thi
 #### --onlyOnChange:
 Only merge if the game or the mod assembies differ.
 #### --asNamed:
-Merge the mods with the named assembly. **Requered**
+Merge the mods with the named assembly. **Required**
 #### --mergeXML:
 Merge the documentation files too when merging the game.
 
@@ -72,7 +72,7 @@ The arguments to run the game with.
 ```
 Creates a new folder for a mod, or clears the contents of the existing one.<br>
 #### -name "FolderName":
-The folder name of the mod to create. **Requered**
+The folder name of the mod to create. **Required**
 
 ## Copy  
 ```
@@ -84,7 +84,7 @@ The path to copy the file/directory to.
 #### -toMod "FolderName":
 The folder name of the mod to copy the file/directory to.
 #### -from "Path":
-The path to copy the file/directory from. **Requered**
+The path to copy the file/directory from. **Required**
 
 ## DevMerge 
 ```
@@ -95,7 +95,7 @@ Any mod listed under `DevMods:` will also be added.
 #### --onlyOnChange:
 Only merge if the game or the mod assembies differ.
 #### -id "ModId":
-The name of the mod to create the dev assembly for. **Requered**
+The name of the mod to create the dev assembly for. **Required**
 #### --mergeXML:
 Merge the documentation files too when merging the game. **Should be set.**
 #### -nameOverride "DevLightning.dll":
@@ -108,6 +108,6 @@ Overrides the file name of the generated dev assembly. The default value is: `De
 Exports the mod with the folder name to the provided path.<br>
 The export is asyncronous.
 #### -name "FolderName":
-The folder name of the mod to export. **Requered**
+The folder name of the mod to export. **Required**
 #### -outputPath "Path":
-The path to generate the output to. **Requered**
+The path to generate the output to. **Required**
