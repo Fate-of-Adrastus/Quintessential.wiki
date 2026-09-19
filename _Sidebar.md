@@ -14,5 +14,5 @@
 <summary>&emsp;&ensp;&nbsp;<a>For Mod developers</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mod Structure](Mod-Structure)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Getting Started](Getting-Started)<br>
 </details>
