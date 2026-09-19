@@ -1,9 +1,9 @@
 
-&emsp;&ensp;&thinsp;&hairsp;<a href="Home">Home</a>
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="Home">Home</a>
 
 <details open>
 <summary>&emsp;&ensp;&nbsp;<a>For Players</a>
-</summary><!-- BLANK LINE BELOW -->
+</summary>
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[How to mod the game](How-to-mod-the-game)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mod List](Mod-List)<br>
@@ -12,8 +12,14 @@
 
 <details open>
 <summary>&emsp;&ensp;&nbsp;<a>For Mod developers</a>
-</summary><!-- BLANK LINE BELOW -->
+</summary>
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Getting Started](Getting-Started)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The Tasks System](The-Tasks-System)<br>
+<details>
+<summary>&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
+</summary>
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ILInjects](ILInjects)<br>
+</details>
 </details>

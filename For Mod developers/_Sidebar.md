@@ -1,5 +1,5 @@
 
-&emsp;&ensp;&thinsp;&hairsp;<a href="Home">Home</a>
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="Home">Home</a>
 
 <details>
 <summary>&emsp;&ensp;&nbsp;<a>For Players</a>
@@ -16,4 +16,10 @@
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Getting Started](Getting-Started)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The Tasks System](The-Tasks-System)<br>
+<details>
+<summary>&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
+</summary>
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ILInjects](ILInjects)<br>
+</details>
 </details>

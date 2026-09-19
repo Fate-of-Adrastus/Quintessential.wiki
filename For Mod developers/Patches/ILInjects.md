@@ -1,0 +1,148 @@
+## ILInjects
+
+ILInjects are an advanced forms of patches.<br>
+They directly patch the Intermediary Language code of the targeted method.<br>
+Thus they are much harder to use, but allow much more precise modification of base methods.
+
+You can target a method with an ILInject by adding the `[MonoModILInject]` attribute.
+```c#
+public patch_Class {
+
+    [MonoModILInject("TargetMethod")]
+    public static void PatchTargetMethod(MethodDefinition method, CustomAttribute attrib) {
+        // Here goes the IL patching code.
+    }
+}
+```
+Unlike all other patches IL pathces are run by Mutatum, and not the game.<br>
+Thus you must not call any other method define outside of system libraries MonoMod and MonoCecil.<br>
+This includes your own methods.<br>
+Aditionally you must not call IL methods from game methods since they won't be present in the modded game.
+
+It's also recommended get a handy tool like ILSpy or dnSpy to look around in your target method:<br>
+![IL_lookaround.png](./IL_lookaround.png)
+
+### Looking Around
+
+Inside the method you can make edits to the modded assembly.<br>
+Firstly you can edit the method using the `MethodDefinition`.<br>
+Get the ILCursor of a method like:
+```c#
+ILCursor cursor = new(new ILContext(method));
+```
+With this cursor you can move around the IL code of the method.<br>
+The following methods will move you to the next, or the previous set of instructions matching the predicates
+```c#
+cursor.TryGotoNext(MoveType, predicates ...);
+cursor.TryGotoPrev(MoveType, predicates ...);
+
+MoveType.After  // After the match for the predicates.
+MoveType.Before // Before the match for the predicates.
+
+#Example:
+cursor.TryGotoNext(MoveType.After,
+    instr => instr.MatchLdarg0(),
+    instr => instr.MatchCallvirt("Sim", "GetSolution"));
+```
+The example will find the next place in the IL code where the `Ldarg0` instruction is followed by a `Callvirt` instruction to the `Sim::GetSolution` method,<br>
+and set the cursor position before the first match.
+
+A different way to move around is using the cursor index:
+```c#
+cursor.Index++; // Step forwards.
+cursor.Index--; // Step backwards.
+```
+However try not to use this for more than a few steps, since if other mods make edits to the same method in a runtime environment<br>
+you might find the metod your editing looking drastically different from the one in your dev environment.
+
+You can access the nearby instruction to the cursor with:
+```c#
+cursor.Next         // The instruction following the cursor.
+cursor.Prev         // The instruction preceding the cursor.
+cursor.Next.Next    // The instruction following the instruction following the cursor.
+...
+```
+Try `Console.WriteLine(cursor.Next);` and see what it outputs.
+
+If you save an instruction you can go back to it later.
+```c#
+Instruction instr = cursor.Next;    // Save ther instruction after the cursor.
+curso.Index += 100;                 // Move far away.
+...
+cursor.Goto(instr, MoveType.Before); // Come back to before the instruction.
+```
+
+### Making Edits
+
+You can add or remove an instruction to the current position of the cursor by calling:
+```c#
+cursor.Emit(OpCode, Operand);   // Emit a new Instruction with the specified opCode.
+
+cursor.RemoveRange(n);          // Remove the following n instructions.
+cursor.Remove();                // Remove the following instruction.
+```
+
+Different instructions need different operands.
+* `Branch` instructions need an `Instruction` to branch to.
+* `Ldarg` instructions need an `index` to determine which argument or local to push to the stack.
+* `Ldloc` instructions can be made with a `VariableReference` or an `index`.
+* `Ldfld` and Ldsfld, instructions need a `FieldReference` to retrieve.
+* These instructions also have St... variants that store to the given argument, local, or variable.
+* `Call` instructions need a `MethodReference` to call.
+
+You can get these by stealing them from the edited method with something like:
+```c#
+cursor.TryGotoNext(MoveType.Before,
+    instr => instr.MatchCallvirt("Molecule", "Clone"));
+MethodReference clone = (MethodReference)cursor.Next;
+
+// Or use to get the next method and move to it:
+MethodReference getCurrent = null;
+referenceCulsor.TryGotoNext(instr => instr.MatchCall(out getCurrent));
+```
+
+Or by searching for them in the assembly:
+```c#
+TypeDefinition sim = MonoModRule.Modder.FindType("Sim").Resolve();
+MethodDefinition runCycleGlyphs = sim.Methods.First(f => f.Name.Equals("RunCycleGlyphs"));
+```
+
+You can even create a new local varriable:
+```c#
+TypeDefinition atomType = MonoModRule.Modder.FindType("AtomType").Resolve();
+
+method.Body.Variables.Add(new VariableDefinition(atomType));
+VariableDefinition newAtomVariable = method.Body.Variables[^1];
+```
+
+To learn more about the specific opCodes visit the [Microsoft documentation](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes?view=net-11.0#fields).
+
+### Debugging ILInjects
+
+There are two main ways to debug ILInjects.
+
+Firstly you could try to use the `Debugger.Break();` method.<br>
+Sadly this doesn't allways works and thus is kind of unreliable.
+
+The other method is to Add logging to an IL method.
+```c#
+Console.WriteLine("My debug message!");
+MonoModRule.Modder.Log("My debug message!");    // Pick your choice both are fine.
+```
+You can also add loging to predicates like:
+```c#
+cursor.TryGotoNext(MoveType.After,
+    instr => {
+        Console.WriteLine("stage 0: " instr);
+        return instr.MatchLdarg0();
+    },
+    instr => {
+        Console.WriteLine("stage 1: " instr);
+        return instr.MatchCallvirt("Sim", "GetSolution");
+    });
+```
+
+By using a tool like ILSpy or dnSpy, you can also investigate the resoulting IL code of a method<br>
+and see if there are any decompilation errors.<br>
+However the lack of errors doesn't mean that the method contains correct IL code.<br>
+**Allways try out the patched method in game!**
