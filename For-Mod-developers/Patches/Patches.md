@@ -7,7 +7,7 @@ A patch class should have a name like: `patch_PatchedClass`.<br>
 They must only be abstract if the targeted class is abstract, and they should public.<br>
 They can also target structs but the patch should be a struct in this case.
 
-It's not nescasarry but recommended to follow this convention even when the patched class<br>
+It's not necessary but recommended to follow this convention even when the patched class<br>
 belongs to a namespace or is nested. In this case however one must use the `[MonoModPatch]` attribute like:
 ```c#
 using MonoMod;
@@ -65,7 +65,7 @@ public class patch_Class {
 ```
 This also allows you to modify the methods parameters, or return value.
 
-When multiple mods add such method wraps their cod gets applied in a sequential order,<br>
+When multiple mods add such method wraps their code gets applied in a sequential order,<br>
 meaning that `orig_TargetMethod` will contain all patches applied by your dependencies.
 
 ## Adding fields and mehods
