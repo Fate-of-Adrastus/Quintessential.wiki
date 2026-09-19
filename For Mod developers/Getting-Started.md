@@ -44,7 +44,7 @@ It's recommended to make a separate installation per developed mod. In the templ
 
 Change the paths to point to your project, by replacing `D:\C#_projects\TemplateMod` with the path to yours.<br>
 Uncomment the following section to version the `task.txt` file: ( Change the path here too. )
-```md
+```
 # CopyTasksPath:
 # D:\C#_projects\TemplateMod
 ```
