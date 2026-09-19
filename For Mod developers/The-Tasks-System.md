@@ -6,9 +6,12 @@ If lines start with \* after a given section all such lines will be taken as a l
 
 The file consists of multiple sections defining different details:
 - Tasks:&emsp;&emsp;&emsp;&emsp;&emsp;The main section detailed down below.
-- AutoExit:&emsp;&emsp;&emsp;&ensp;Should be followed by `true` or `false`, if set to true Mutatum will self-close when no errors are thrown during runtime.
-- CopyTasksPath:&ensp;&nbsp;Used for versioning the given `task.txt` file. When read by Mutatum a copy will be generated in the provided folder.
-- DevMods:&emsp;&emsp;&emsp;The replacement of optional dependencies. The provided mods will be merged into the dev dll, allowning you to use their code.<br>
+- AutoExit:&emsp;&emsp;&emsp;&ensp;Should be followed by `true` or `false`.<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;If set to true Mutatum will self-close when no errors are thrown during runtime
+- CopyTasksPath:&ensp;&nbsp;Used for versioning the given `task.txt` file.<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;When read by Mutatum a copy will be generated in the provided folder.
+- DevMods:&emsp;&emsp;&emsp;The replacement of optional dependencies.<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;The provided mods will be merged into the dev dll, allowning you to use their code.<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;But will not be reqiered to run the mod. **Allways test your mod without these optional dependencies!**
 
 # The Tasks
