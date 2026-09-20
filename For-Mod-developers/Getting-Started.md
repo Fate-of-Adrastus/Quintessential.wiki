@@ -21,7 +21,7 @@ A file could look like this:
 }
 ```
 
-The mod's id must be from lower case letters, numers, and underscores.  It must match the following regex: `[a-z0-9_]+`
+The mod's id must be from lower case letters, numbers, and underscores.  It must match the following regex: `[a-z0-9_]+`
 
 The version should follow semantic versioning: `major.minor.patch`, where the patch number changes on bugfix releases, and the major version changes on releases that break existing saves, or break mods that depend on this.
 
@@ -51,8 +51,8 @@ Uncomment the following section to version the `task.txt` file: ( Change the pat
 Replace `TemplateModFolderName` with your mod's folder name, and `template_modid` with your modid.
 
 Find the `modMeta.jsonc` file and replace the modid, version, dll, and other fields here too.<br>
-Rename the slnx file and change the reference in it's contents from `TemplateMod` to your dll name. ( This will also be your project name. )<br>
-Proceed similarly with the csproj file, be sure to replace the path here too
+Rename the slnx file and change the reference in its contents from `TemplateMod` to your dll name. ( This will also be your project name. )<br>
+Proceed similarly with the csproj file; be sure to replace the path here too.
 
 Go to `Properties/launchSettings.json` and replace the path to your Mutatum and game folder.<br>
 Finally rename the remaining folders, and the c# file from `TemplateMod`.
@@ -130,5 +130,5 @@ public class Foo : QuintessentialMod, IDataMod {
 ```
 
 ## Packaging for distribution
-When runing Mutatum your mod should ge auto packaged into the `TestEnvironment/_builds` folder.<br>
+When running Mutatum your mod should be auto packaged into the `TestEnvironment/_builds` folder.<br>
 This is done by the export task, **all** files in the `Mod/MyMod` folder will be put into the generated zip file.
