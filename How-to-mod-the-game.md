@@ -1,5 +1,5 @@
 # Windows
-1. Change to the previous build
+1. Change to the Community Edition
     1. If you’re using Steam, select Opus Magnum, click on Manage ( *gear icon* ) 
     2. Select `Properties`
     3. Select `Game Versions & Betas`, then select `community-edition`
