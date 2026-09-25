@@ -39,8 +39,11 @@ It's recommended to add your textures to `Content/textures/my_modid`.
 ## Code modding
 To create a code mod clone the [TemplateMod](https://github.com/QuintessentialOM/TemplateMod).<br>
 Move the `tasks.txt` file into the game folder.<br>
-It's recommended to make a separate installation per developed mod. In the template mod this is the `TestEnvironment` folder.<br>
-**Be sure to add the folder to the gitignore file if you're using a different one from TestEnvironment**
+
+> [!IMPORTANT]
+> It's advised not to use the same game copy for multiple mods development.
+> Among many things this makes restart times longer, since unneeded mods
+> need to be merged into the game, and it makes the tasks.txt less readable.
 
 Change the paths to point to your project, by replacing `D:\C#_projects\TemplateMod` with the path to yours.<br>
 Uncomment the following section to version the `task.txt` file: ( Change the path here too. )
@@ -131,4 +134,4 @@ public class Foo : QuintessentialMod, IDataMod {
 
 ## Packaging for distribution
 When running Mutatum your mod should be auto packaged into the `TestEnvironment/_builds` folder.<br>
-This is done by the export task, **all** files in the `Mod/MyMod` folder will be put into the generated zip file.
+This is done by the [export](The-Tasks-System#export) task, **all** files in the `Mod/MyMod` folder will be put into the generated zip file.
