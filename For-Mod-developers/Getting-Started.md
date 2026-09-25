@@ -38,11 +38,11 @@ It's recommended to add your textures to `Content/textures/my_modid`.
 
 ## Code modding
 To create a code mod clone the [TemplateMod](https://github.com/QuintessentialOM/TemplateMod).<br>
-Move the `tasks.txt` file into the game folder.<br>
+Move the `tasks.txt` file into the game folder. ( See [The Tasks System](The-Tasks-System) for tailoring this file to your needs. ) <br>
 
 > [!IMPORTANT]
-> It's advised not to use the same game copy for multiple mods development.
-> Among many things this makes restart times longer, since unneeded mods
+> It's advised not to use the same game copy for multiple mods development.<br>
+> Among many things this makes restart times longer, since unneeded mods<br>
 > need to be merged into the game, and it makes the tasks.txt less readable.
 
 Change the paths to point to your project, by replacing `D:\C#_projects\TemplateMod` with the path to yours.<br>
