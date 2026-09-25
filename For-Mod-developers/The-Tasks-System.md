@@ -60,7 +60,7 @@ You should have this task **before** any **merge** or devMerge task.<br>
 The folder name of the mod to create. **Required**
 
 > [!CAUTION]
-> This will delete the existing folder do not store your project there. 
+> This will delete the existing folder, do not store your project there.
 
 ## Copy  
 ```
@@ -177,6 +177,6 @@ CopyTasksPath:
 ```
 
 > [!IMPORTANT]
-> It's advised not to use the same game copy for multiple mods development.
-> Among many things this makes restart times longer, since unneeded mods
+> It's advised not to use the same game copy for multiple mods development.<br>
+> Among many things this makes restart times longer, since unneeded mods<br>
 > need to be merged into the game, and it makes the tasks.txt less readable.
