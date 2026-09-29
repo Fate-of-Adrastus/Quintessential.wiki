@@ -1,3 +1,5 @@
+[Windows](#windows) • [Linux](#linux) • [macOS](#mac)
+
 # Windows
 1. Change to the Community Edition
     1. If you’re using Steam, select Opus Magnum, click on Manage ( *gear icon* ) 
@@ -84,7 +86,7 @@
     * Puzzles: `~/.local/share/Opus Magnum/Modded/custom`
     * Solutions: `~/.local/share/Opus Magnum/Modded`
 
-# Mac
+# macOS
 
 **TODO:** These instructions may need updating for CE modding.
 
