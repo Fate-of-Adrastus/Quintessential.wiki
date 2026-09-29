@@ -42,84 +42,50 @@
 
 # Linux
 
-Todo
-<!--
-1. Your dependencies are `mono` and `dotnet`. You can follow this guide to get `dotnet` on Linux : [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux). Note that you require both the sdk to build.
+1. Install the .NET 10 SDK and runtime.
+    * You can follow this guide to get .NET on Linux: [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
+2. You will also need `git` and `mono`. You can most likely install these using your Linux distribution's package manager.
+3. Change to the Community Edition.
+    1. If you’re using Steam, select Opus Magnum, click on Manage (*gear icon*).
+    2. Select `Properties`.
+    3. Select `Game Versions & Betas`, then select `community-edition`.
 
-2. Change to the previous build
-    1. If you’re using Steam, right-click on Opus Magnum
-    2. Select `Properties`
-    3. Select `Betas`, select `previous - Public default branch` from the dropdown menu
+![select_properties.png](./General/select_properties.png)
 
-![](https://imgur.com/AEw9urd.png)
+![select_community_edition.png](./General/select_community_edition.png)
 
-![](https://imgur.com/arYUrG6.png)
+4. While you are in the `Properties` menu, go to `Compatibility` and make sure `Force the use of a specific Steam Play compatibility tool` is unchecked.
+5. Copy the Opus Magnum folder to a new folder (we'll call this the *game folder*).
 
-3. While you are in the `Properties` menu, go to `Compatibility` and make sure `Force the use of a specific Steam Play compatibility tool` is unchecked.
+    If you’re using Steam, right-click on Opus Magnum, then select `Manage > Browse Local Files` to open local Opus Magnum folder
 
-4. Download [QuintessentialFirstSetupV1.zip](https://drive.google.com/file/d/1oT8y-gVtzEMDGDo5vktolJewCWsOgxjj/view?usp=drivesdk)
+![browse_local_files.png](./General/browse_local_files.png)
 
-5. Unzip and copy all contents to Opus Magnum folder 
-    1. If you’re using Steam, right-click on Opus Magnum, then select `Manage > Browse Local Files` to open local Opus Magnum folder
+6. Clone the `coreifier` branch of <https://github.com/QuintessentialOM/OpusMutatum> somewhere: `git clone https://github.com/QuintessentialOM/OpusMutatum --branch=coreifier`
+7. In the OpusMutatum clone, run `dotnet publish -c:Debug`
+8. Copy everything in the `bin/Debug/net10.0/publish` folder into the *game folder*.
+9. Clone <https://github.com/Fate-of-Adrastus/om_mappings> somewhere: `git clone https://github.com/Fate-of-Adrastus/om_mappings`
+10. Copy everything in the `intermediary` and `named` folders into the corresponding folders in `<game folder>/modded/Mappings`.
+11. Download [MutatumSetupKit.zip](https://github.com/Fate-of-Adrastus/OpusMutatum/releases/latest) and copy the `.dll` files from its `modded` folder to the `modded` folder in the *game folder*.
+12. Download the latest version of [Quintessential](https://github.com/Fate-of-Adrastus/Quintessential/releases/latest) ( all 3 zip files ) and add them to the `modded/Mods` folder in the *game folder*.
+13. In the game folder, run `./OpusMutatum`. This will launch the modded game.
 
-![](https://imgur.com/AR8k70o.png)
+    The lower left corner of the start screen should say:
+>     Quintessential v0.7.0 (or later!)
+>     3 mods loaded
+![A modded instance of Opus Magnum with a few mods added in. ](./General/loaded_mods.png)
 
-6. In a directory that preferably isn't Opus Magnum, run  
-    `git clone https://github.com/QuintessentialOM/OpusMutatum/` 
-and 
-    `git clone https://github.com/QuintessentialOM/Quintessential`. 
-
-7. `cd OpusMutatum` and run `dotnet build`. Copy the outputs from `bin/Debug/net40` into your Opus Magnum folder.
-
-8. Run `mono OpusMutatum.exe strings`, then `mono OpusMutatum.exe intermediary` in the Opus Magnum folder.
-
-9. Return to the directory in Step 6 and `cd Quintessential`. Then, open  `Quintessential.csproj` in a text editor. 
-
-10. Identify the lines that look like the following,
-
->      <ItemGroup>
->        <Reference Include="Ionic.Zip.Reduced">
->          <HintPath>Ionic.Zip.Reduced.dll</HintPath>
->          <CopyLocal>False</CopyLocal>
->        </Reference>
->        <Reference Include="Lightning">
->          <HintPath>IntermediaryLightning.exe</HintPath>
->          <Private>false</Private>
->          <CopyLocal>False</CopyLocal>
->        </Reference>
->        <Reference Include="Mono.Cecil">
->          <HintPath>Mono.Cecil.dll</HintPath>
->          <CopyLocal>False</CopyLocal>
->        </Reference>
->        <Reference Include="MonoMod">
->          <HintPath>MonoMod.exe</HintPath>
->          <CopyLocal>False</CopyLocal>
->        </Reference>
->        <Reference Include="MonoMod.Common">
->          <HintPath>MonoMod.Common.dll</HintPath>
->          <CopyLocal>False</CopyLocal>
->        </Reference>
->        <Reference Include="MonoMod.Utils">
->          <HintPath>MonoMod.Utils.dll</HintPath>
->          <CopyLocal>False</CopyLocal>
->        </Reference>
->      </ItemGroup>
-
-Changing the paths in `<HintPath>` as above. Open your Opus Magnum folder and copy the six files `Ionic.Zip.Reduced.dll`, `IntermediaryLightning.exe`, `Mono.Cecil.dll`, `MonoMod.exe`, `MonoMod.Common.dll` and `MonoMod.Utils.dll` back into your Quintessential folder. 
-
-11. Open the Quintessential directory in a terminal and run `dotnet build`. Copy the outputs from `bin/Debug/net452` into your Opus Magnum folder.
-
-12. In your Opus Magnum folder, run `mono OpusMutatum.exe`.
-
-13. If that went well, you should see several new files. The files named `ModdedLightning.bin.x86` and `ModdedLightning.bin.x86_64` are the files you will run, depending on your computer's architecture.
-
-14. The lower left corner of the start screen should say 
->     Quintessential v0.4.0
->     1 mods loaded
-
-![A modded instance of Opus Magnum with a few mods added in. ](https://imgur.com/Z54at61.png)
-
-15. Solutions are in the directory `~/.local/share/Opus Magnum/NonSteamUser`, custom puzzles in the `custom` subdirectory.
+14. Now that you have a modded game, [add some mods](Mod-List).
+    1. Download a zip file from the link. You should download the release, not the source code.
+![You should download the release, not the source code.](./General/release_not_source.png)
+    2. Place it into `<game folder>/modded/Mods`
+    3. Run `./OpusMutatum`
+15. The custom puzzles and solutions will be saved in: 
+    * Puzzles: `~/.local/share/Opus Magnum/Modded/custom`
+    * Solutions: `~/.local/share/Opus Magnum/Modded`
 
 # Mac
+
+**TODO:** These instructions may need updating for CE modding.
+
 Similar to Linux, see specific instructions here: [Instructions for Mac](https://docs.google.com/document/d/18V8UPv3-vZikv3cJir5w6uJ3PQZFJ2O43jOpfEwDp7Q/edit?tab=t.0)
