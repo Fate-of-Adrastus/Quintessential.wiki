@@ -7,24 +7,24 @@ If lines start with \* after a given section, all such lines will be taken as a 
 The file consists of multiple sections defining different details:
 - Tasks:&emsp;&emsp;&emsp;&emsp;&emsp;The main section detailed down below.
 - AutoExit:&emsp;&emsp;&emsp;&ensp;Should be followed by `true` or `false`.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;If set to true, Mutatum will self-close when no errors are thrown during runtime
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;If set to true, Mutatum will self-close, even if no errors are thrown during runtime.
 - CopyTasksPath:&ensp;&nbsp;Used for versioning the given `tasks.txt` file.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;When read by Mutatum a copy will be generated in the provided folder.
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;When read by Mutatum, a copy will be generated in the provided folder.
 - DevMods:&emsp;&emsp;&emsp;The replacement of optional dependencies.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;The provided mods will be merged into the dev dll, allowing you to use their code.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;But will not be reqiered to run the mod. **Always test your mod without these optional dependencies!**
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;The provided mods will be merged into the dev dll, allowing you to use their code,<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&hairsp;&hairsp;but they will not be required to run the mod. **Always test your mod without these optional dependencies!**
 
 See the [example](The-Tasks-System#example) at the end for further reference or one of the following repositories for their own:
-* [Quintessential](https://github.com/Fate-of-Adrastus/Quintessential/blob/dev/tasks.txt) ( Albeit this is way more advanced than what an average mod needs. )
+* [Quintessential](https://github.com/Fate-of-Adrastus/Quintessential/blob/dev/tasks.txt) ( This is much more advanced than what an average mod needs. )
 * [UnstableElements CE test port](https://github.com/Fate-of-Adrastus/UnstableElementsCE-Test/blob/master/tasks.txt)
 
 # Tasks
 
-Each task has a type followed by the arguments. For example:<br>
+Each task has a type followed by a list of arguments. For example:<br>
 ```
 * devMerge --onlyOnChange --mergeXML -id "template_modid" 
 ```
-Arguments starting with -- are flags, while the ones starting with - take in the next one as parameters.<br>
+Arguments starting with -- are flags, while arguments starting with - take in the next argument as a parameter.<br>
 They will be executed in a sequential order, each task* waiting for the next to complete.
 
 <p style="line-height: 1.2;"><sub>
@@ -54,7 +54,7 @@ Only generate the assemblies if they don't already exist for the given game vers
 ```
 * newMod -name "FolderName"
 ```
-Creates a new folder for a mod, or clears the contents of the existing one.<br>
+Creates a new folder for a mod. If the folder already exists, clears the contents of the existing one.<br>
 You should have this task **before** any **merge** or devMerge task.<br>
 #### -name "FolderName":
 The folder name of the mod to create. **Required**
@@ -66,7 +66,7 @@ The folder name of the mod to create. **Required**
 ```
 * copy -toMod "FolderName" -from "D:\Path\To\My\Mod\modMeta.jsonc"
 ```
-Copies a file or a directory to a mod, or a path.<br>
+Copies a file or a directory to a mod or a path.<br>
 Used in conjunction with the newMod task to copy mods from the project directories to the mod folder.<br>
 #### -to "Path":
 The path to copy the file/directory to.
@@ -177,6 +177,6 @@ CopyTasksPath:
 ```
 
 > [!IMPORTANT]
-> It's advised not to use the same game copy for multiple mods development.<br>
-> Among many things this makes restart times longer, since unneeded mods<br>
+> It's advised not to use the same game copy to develop multiple mods.<br>
+> Among many things, this makes restart times longer, since unneeded mods<br>
 > need to be merged into the game, and it makes the tasks.txt less readable.
