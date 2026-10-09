@@ -1,7 +1,7 @@
 ## Mod Structure
-A Quintessential mod is a folder or zip file, containing any number of textures and assets, possibly compiled code, and a `modMeta.jsonc` file.
+A Quintessential mod is a folder or zip file containing any number of textures and assets, possibly compiled code, and a `modMeta.jsonc` file.
 
-The `modMeta.jsonc` file must be in the mod's root (i.e. directly inside the folder or zip file), and contains the mod's id and version, and optionally a list of dependencies, and path to a DLL file. 
+The `modMeta.jsonc` file must be in the mod's root (i.e. directly inside the folder or zip file), and contains the mod's ID, version number, URL to a GitHub page, path to a dll file, and optionally a list of dependencies.
 
 A file could look like this:
 
@@ -21,53 +21,53 @@ A file could look like this:
 }
 ```
 
-The mod's id must be from lower case letters, numbers, and underscores.  It must match the following regex: `[a-z0-9_]+`
+The mod's ID must consist of only lowercase letters, numbers, and underscores, i.e. it must match the following regex: `[a-z0-9_]+`
 
-The version should follow semantic versioning: `major.minor.patch`, where the patch number changes on bugfix releases, and the major version changes on releases that break existing saves, or break mods that depend on this.
+The version number should follow semantic versioning: `major.minor.patch`, where the patch number changes on bugfix releases, and the major version changes on releases that break existing saves and other mods that depend on this one.
 
-The url should lead to the mods github page.<br>
-While `dll` and `icon` are relative paths from the mod's root to a dll and an image.<br>
+The URL should lead to the mod's github page.<br>
+`dll` and `icon` are relative paths from the mod's root to a dll file and an image.<br>
 Code modding is detailed later.
 
-All dependencies must be present, in the specified version range. The mod will always be loaded after the dependencies.<br>
-Conflicts are mods that shouldn't be present with the given mod. When both are present Mutatum will fail to load.
+All dependencies must be present and in the specified version range. Mods will always be loaded after their dependencies.<br>
+Conflicts are mods that shouldn't be present with the given mod. If conflicting mods are present, Mutatum will fail to load.
 
-## Adding and replacing textures
-To include textures, create a `Content` folder in your mod's root. Any textures there will override vanilla's ones (if they have the same name and path). Other assets, like audio or text, can't be overridden yet.<br>
+## Adding and Replacing Textures
+To include textures, create a `Content` folder in your mod's root. Any textures there will override vanilla textures if they have the same name and path. Other assets, like audio or text, can't be overridden yet.<br>
 It's recommended to add your textures to `Content/textures/my_modid`. 
 
-## Code modding
-To create a code mod clone the [TemplateMod](https://github.com/QuintessentialOM/TemplateMod).<br>
-Move the `tasks.txt` file into the game folder. ( See [The Tasks System](The-Tasks-System) for tailoring this file to your needs. ) <br>
+## Code Modding
+To create a code mod, clone the [TemplateMod](https://github.com/QuintessentialOM/TemplateMod).<br>
+Move the `tasks.txt` file into the game folder. ( See [The Tasks System](The-Tasks-System) for more information. ) <br>
 Create a copy of the modded game in the TestEnvironment folder.
 
 > [!IMPORTANT]
-> It's advised not to use the same game copy for multiple mods development.<br>
-> Among many things this makes restart times longer, since unneeded mods<br>
-> need to be merged into the game, and it makes the tasks.txt less readable.
+> It's advised not to use the same game copy to develop multiple mods.<br>
+> Among many things, this increases restart times, since unneeded mods<br>
+> need to be merged into the game, and also makes tasks.txt less readable.
 
 Change the paths to point to your project, by replacing `D:\C#_projects\TemplateMod` with the path to yours.<br>
-Uncomment the following section to version the `task.txt` file: ( Change the path here too. )
+Uncomment the following section to version the `tasks.txt` file: ( Change the path here too. )
 ```
 # CopyTasksPath:
 # D:\C#_projects\TemplateMod
 ```
-Replace `TemplateModFolderName` with your mod's folder name, and `template_modid` with your modid.
+Replace `TemplateModFolderName` with your mod's folder name, and `template_modid` with your mod's ID.
 
 Find the `modMeta.jsonc` file and replace the modid, version, dll, and other fields here too.<br>
 Rename the slnx file and change the reference in its contents from `TemplateMod` to your dll name. ( This will also be your project name. )<br>
 Proceed similarly with the csproj file; be sure to replace the path here too.
 
-Go to `Properties/launchSettings.json` and replace the path to your Mutatum and game folder.<br>
-Finally rename the remaining folders, and the c# file from `TemplateMod`.
+Next, go to `Properties/launchSettings.json` and replace the paths with paths to your Mutatum and game folder.<br>
+Finally, rename the remaining folders, and the C# file from `TemplateMod`.
 
-Open the solution in your IDE and rename the c# class & namespace too. ( This will be your mod class. )
+Open the solution in your IDE and rename the C# class and namespace too. ( This will be your mod class. )
 
 ### Mod Settings
 
-You can add settings to your mod, which can be accessed in the Mods menu and persist between loads. Create a class for storing your settings, with a public field per setting. Set the `Settings` field to an instance of your settings type, and override `SettingsType` to return the settings type.
+You can add settings to your mod, which can be accessed in the Mods menu and persist between loads. Create a class for storing your settings, with a public field for each setting. Set the `Settings` field to an instance of your settings type, and override `SettingsType` to return the settings type.
 
-Boolean fields appear as checkboxes, and `SettingsButton` fields appear as clickable buttons. To set the label for the field manually, assign the `SettingsLabel` attribute to the field. (Button fields, and anything else you don't want serialized, must be assigned `JsonIgnore`.)
+Boolean fields appear as checkboxes, and `SettingsButton` fields appear as clickable buttons. To set the label for the field manually, assign the `SettingsLabel` attribute to the field. (Button fields, and anything else you don't want serialized, should be assigned `JsonIgnore`.)
 
 Settings are loaded just before `PostLoad`, and `ApplySettings` is called whenever (non-button) settings are loaded or modified.
 
@@ -98,7 +98,7 @@ public class ModClass : QuintessentialMod, IDataMod {
 }
 ```
 ### Quintessential Mod
-When you make a class that inherits from QuintessentialMod, six methods must be defined (but can be empty).
+When you make a class that inherits from QuintessentialMod, six methods must be defined (but may be empty).
 <!--&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[How to mod the game](How-to-mod-the-game)<br>-->
 - Load:&emsp;&ensp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Use the log function for a sanity check.
 - LoadContent:&emsp;&emsp;&emsp;&emsp;&emsp;Add your atoms, glyphs, etc.
@@ -133,6 +133,6 @@ public class Foo : QuintessentialMod, IDataMod {
 }
 ```
 
-## Packaging for distribution
-When running Mutatum your mod should be auto packaged into the `TestEnvironment/_builds` folder.<br>
-This is done by the [export](The-Tasks-System#export) task, **all** files in the `Mod/MyMod` folder will be put into the generated zip file.
+## Packaging for Distribution
+When running Mutatum, your mod should be auto packaged into the `TestEnvironment/_builds` folder.<br>
+This is done by the [export](The-Tasks-System#export) task. **All** files in the `Mod/MyMod` folder will be put into the generated zip file.
