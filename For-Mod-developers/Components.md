@@ -1,6 +1,6 @@
 # The Component System
 Components are objects that can be attached to a component holder.<br/>
-By default Quintessential turns the followng objects in to holders:
+By default Quintessential turns the followng objects into component holders:
 * Atom
 * Bond
 * Molecule
@@ -15,9 +15,9 @@ Components can be used for various purposes:
 * Saving & loading data for a holder.
 * Reacting to events and callbacks that happen on the holder.
 
-## Accessing componetns
+## Accessing Components
 
-To create a component you have to implement the component interface of the given holder.<br/>
+To create a component, you have to implement the component interface of the given holder.<br/>
 i.e.: `IAtomComponent`, `ISimStateComponent`, ...
 
 All components must implement the following methods and properties:
@@ -27,14 +27,14 @@ public class MyComponent : IPartComponent {
     public Identifier Id => "modid:my_component";
 
     public void OnBind(Part self) {
-        // Called when the componet is added to a holder.
+        // Called when the component is added to a holder.
     }
 
     public void OnUnbind(Part self) {
-        // Called when the componet is removed from a holder.
+        // Called when the component is removed from a holder.
     }
 }
-// Note! Instead of Part the holders type will be used with other componet interfaces. 
+// Note! Instead of Part the holders type will be used with other component interfaces. 
 ```
 The rest of the interface methods are component specific.
 
@@ -50,7 +50,7 @@ p.AddComponent(new MyComponent());
 // Adds a component or does nothing if one is already present.
 p.AddComponentSafe("modid:my_component", () => new MyComponent());
 
-// Retrieves the component with the provided id or throws if it isn't are present.
+// Retrieves the component with the provided Id or throws if it isn't present.
 p.GetComponent("modid:my_component");
 
 // Returns true if the holder has a component with the provided Id.
@@ -63,10 +63,10 @@ p.RemoveComponent("modid:my_component");
 p.TryGetComponent("modid:my_component", out IPartComponent myComponent);
 ```
 
-## Component serialization
+## Component Serialization
 
-If the holder has the `RegisterComponent` method it should be called somewhere in the Content phase.<br/>
-Here you can provide a Codec for your componet to be serialized with.
+If the holder has the `RegisterComponent` method, it should be called somewhere in the Content phase.<br/>
+Here you can provide a Codec for your component to be serialized with.
 ```c#
 static readonly Codec<IPartComponent> CODEC = Codec.Create(...);
 // In LoadContent:
