@@ -16,10 +16,15 @@
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Getting Started](Getting-Started)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The Tasks System](The-Tasks-System)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Localization](Localization)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Tags](Tags)<br>
 <details>
 <summary>&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
 </summary>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ILInjects](ILInjects)<br>
 </details>
+
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Components](Components)<br>
 </details>
+
