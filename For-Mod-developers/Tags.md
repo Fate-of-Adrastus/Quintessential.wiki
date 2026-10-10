@@ -6,7 +6,7 @@ Quintessential adds AtomTags, PartTags, and BondTags.
 You can interact with these tags using code:
 ```c#
 AtomTag.AtomTags; // Get all currently existing AtomTags
-AtomTag.AtomTags["mod:tagid"]; // Get an AtomTag by it's Id
+AtomTag.AtomTags["mod:tagid"]; // Get an AtomTag by its Id
 AtomTag.AtomTags["mod:tagid"].HasEntry("om:silver"); // Check if silver atoms are inside the tag
 
 
@@ -18,11 +18,11 @@ AtomTag.AtomTags["mod:tagid"].AddAtom(AtomTypes.silver);
 PartTag.PartTags["mod:part_tagid"].AddPart(PartTypes.unbonder);
 ```
 
-There are two kinds of tags. Normal & Table.<br/>
+There are two kinds of tags: normal & table.<br/>
 You can check what category is a tag in with the `IsTable` field.<br/>
-Furthermore all Table tags have Identifiers with the `$` character, but normal tags don't.
+Furthermore, table tags have Identifiers with the `$` character, while normal tags don't.
 
-Unlike normal tags Table tags also store a mapped value ( Identifier ) for each key.
+Unlike normal tags, table tags also store a mapped value ( Identifier ) for each key.
 ```c#
 AtomTag.AtomTags["mod:$table_tagid"].Add(AtomTypes.silver.Id, AtomTypes.lead.Id);
 AtomTag.AtomTags["mod:$table_tagid"].GetMapped(AtomTypes.silver.Id); // returns 'om:lead'
@@ -33,7 +33,7 @@ AtomTag.AtomTags["mod:$table_tagid"].HasEntry(AtomTypes.silver.Id, out Identifie
 
 ## Tag Files
 
-Tags can be loaded from files present in the content folders, and the can also be dumped.
+Tags can be loaded from files present in the content folders. They can also be dumped.
 
 > [!NOTE]
 > Your mod class should implement the `IDataMod` interface to automatically load tags.
