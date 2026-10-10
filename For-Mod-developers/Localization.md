@@ -2,7 +2,7 @@
 
 The `LocString` class represents a string value that is different based on the currently selected language.
 
-Modded versions are stored in the localisation files at the `Content/lang/code.jsonc` path,<br/>
+Quintessential allows creating localization files for ease of use. These are stored in `Content/lang/code.jsonc` path,<br/>
 where *code* stands for the two letter country code associated with the language. i.e.: *en*, *fr*, ...
 
 The structure of these files stands as such:

@@ -17,7 +17,7 @@ Components can be used for various purposes:
 
 ## Accessing componetns
 
-To create a component you must implement the component interface of the given provider.<br/>
+To create a component you have to implement the component interface of the given holder.<br/>
 i.e.: `IAtomComponent`, `ISimStateComponent`, ...
 
 All components must implement the following methods and properties:
@@ -34,12 +34,12 @@ public class MyComponent : IPartComponent {
         // Called when the componet is removed from a holder.
     }
 }
-// Note! Instead of Part the Holders type will be provided with other componet interfaces. 
+// Note! Instead of Part the holders type will be used with other componet interfaces. 
 ```
 The rest of the interface methods are component specific.
 
 > [!IMPORTANT]
-> Each component is unique, meaning that no to components with the same Id can be added to the same holder.
+> Each component is unique, meaning that no components with the same Id can be added to the same holder.
 
 After this the component can be added to the holder:
 ```c#
@@ -68,11 +68,11 @@ p.TryGetComponent("modid:my_component", out IPartComponent myComponent);
 If the holder has the `RegisterComponent` method it should be called somewhere in the Content phase.<br/>
 Here you can provide a Codec for your componet to be serialized with.
 ```c#
-static readonly Codec<MyComponent> CODEC = Codec.Create(...);
+static readonly Codec<IPartComponent> CODEC = Codec.Create(...);
 // In LoadContent:
 Part.RegisterComponent("modid:my_component", MyComponent.CODEC);
 ```
-A component can be serialized with the following holders:
+The following holders support component serialization:
 * Atom
 * Bond
 * Molecule
@@ -82,7 +82,7 @@ A component can be serialized with the following holders:
 
 ## Events & Callbacks
 
-The Molecules supports many events in addition to the interface, these are:
+Molecules have events in addition to the interface methods, these are:
 * OnAddBond
 * OnRemoveAtom
 * OnAddAtom
@@ -92,7 +92,7 @@ The Molecules supports many events in addition to the interface, these are:
 You can access these events from Molecule, Atom, and Bond components.
 
 > [!WARNING]
-> Do not forget to unsubscribe from the event once the component gets separated from the molecule.
+> Do not forget to unsubscribe from the event once the component gets separated from the Molecule.
 
 ## Examples
 

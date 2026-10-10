@@ -36,7 +36,7 @@ AtomTag.AtomTags["mod:$table_tagid"].HasEntry(AtomTypes.silver.Id, out Identifie
 Tags can be loaded from files present in the content folders, and the can also be dumped.
 
 > [!NOTE]
-> Your mod class shoul implement the `IDataMod` interface to automatically load tags.
+> Your mod class should implement the `IDataMod` interface to automatically load tags.
 
 The tag files are located in at the `Content/tags/tagType.jsonc` path,<br/>
 where *tagType* stands for the FileName of the specific tag type. i.e.: *atomTags*, *partTags*, ...
