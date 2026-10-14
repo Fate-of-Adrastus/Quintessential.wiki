@@ -106,7 +106,7 @@
 
 ![browse_local_files.png](./General/browse_local_files.png)
 
-4. Clone the `macos` branch of <https://github.com/fenhl/OpusMutatum> somewhere: `git clone https://github.com/fenhl/OpusMutatum --branch=macos`
+4. Clone the `coreifier` branch of <https://github.com/Fate-of-Adrastus/OpusMutatum> somewhere: `git clone https://github.com/Fate-of-Adrastus/OpusMutatum --branch=coreifier`
 5. In the OpusMutatum clone, run `dotnet publish -c:Debug`
 6. Copy everything in the `bin/Debug/net10.0/publish` folder into the *game folder*.
 7. Clone <https://github.com/Fate-of-Adrastus/om_mappings> somewhere: `git clone https://github.com/Fate-of-Adrastus/om_mappings`
