@@ -63,7 +63,7 @@
 7. In the OpusMutatum clone, run `dotnet publish -c:Debug`
 8. Copy everything in the `bin/Debug/net10.0/publish` folder into the *game folder*.
 9. Clone <https://github.com/QuintessentialOM/om_mappings> somewhere: `git clone https://github.com/QuintessentialOM/om_mappings`
-10. Copy everything in the `intermediary` and `named` folders into the corresponding folders in `<game folder>/modded/Mappings`.
+10. Copy everything in the `intermediary`, `named`, and `documentation` folders into the corresponding folders in `<game folder>/modded/Mappings`.
 11. Download [MutatumSetupKit.zip](https://github.com/QuintessentialOM/OpusMutatum/releases/latest) and copy the `.dll` files from its `modded` folder to the `modded` folder in the *game folder*.
 12. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) (all 3 zip files) and add them to the `modded/Mods` folder in the *game folder*.
 13. In the game folder, run `./OpusMutatum`. This will launch the modded game.
@@ -106,7 +106,7 @@
 5. In the OpusMutatum clone, run `dotnet publish -c:Debug`
 6. Copy everything in the `bin/Debug/net10.0/publish` folder into the *game folder*.
 7. Clone <https://github.com/QuintessentialOM/om_mappings> somewhere: `git clone https://github.com/QuintessentialOM/om_mappings`
-8. Copy everything in the `intermediary` and `named` folders into the corresponding folders in `<game folder>/modded/Mappings`.
+8. Copy everything in the `intermediary`, `named`, and `documentation` folders into the corresponding folders in `<game folder>/modded/Mappings`.
 9. Download [MutatumSetupKit.zip](https://github.com/QuintessentialOM/OpusMutatum/releases/latest) and copy the `.dll` files from its `modded` folder to the `modded` folder in the *game folder*.
 10. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) (all 3 zip files) and add them to the `modded/Mods` folder in the *game folder*.
 11. In the game folder, run `./OpusMutatum`. This will launch the modded game.
